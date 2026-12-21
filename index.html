@@ -5,11 +5,17 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IJland Studio</title>
+    <link rel="stylesheet" href="ijland.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:
+wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:
+wght@500&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
-    <!-- ===== HEADER: always visible ===== -->
+    <!-- ===== HEADER ===== -->
     <header class="site-header">
         <a href="#home" class="logo">
             <img src="fotos/logo.png" alt="IJland Studio logo">
@@ -23,11 +29,12 @@
 
         <nav id="main-nav" class="main-nav">
             <ul>
-                <li><a href="#home">Home</a></li>
                 <li><a href="#studios">Studios</a></li>
-                <li><a href="#references">References</a></li>
                 <li><a href="#services">Services &amp; Rates</a></li>
                 <li><a href="#about">About</a></li>
+                <li><a href="#references">References</a></li>
+                <li><a href="https://wa.me/31XXXXXXXXX" class="book" 
+                    target="_blank" rel="noopener">Book a session</a></li>
             </ul>
         </nav>
     </header>
@@ -90,7 +97,8 @@
             <h2>Studios</h2>
             <p class="section-intro">IJland has two rooms, Studio A and Studio B. Use them together for a classic
                 full-studio recording, with B as the control room and A as the live room, or book them separately as two
-                standalone rooms for smaller sessions. See the full equipment list below, and our <a href="#services">rates</a>.</p>
+                standalone rooms for smaller sessions. See the full equipment list below, and our <a
+                    href="#services">rates</a>.</p>
 
             <div class="studios-grid">
 
@@ -150,12 +158,15 @@
             <!-- FULL EQUIPMENT LIST: opens and closes, no JS needed -->
             <details class="gear-details" id="gear">
                 <summary>Show the full equipment list</summary>
-                <p class="section-intro">We focus on vintage gear: Siemens V276 preamps and W295b EQs, the famous drum sound
-                    of the room through our Toft ATB console, and a Tascam 80-8 tape machine. All instruments are available
+                <p class="section-intro">We focus on vintage gear: Siemens V276 preamps and W295b EQs, the famous drum
+                    sound
+                    of the room through our Toft ATB console, and a Tascam 80-8 tape machine. All instruments are
+                    available
                     for you to use, at all times.</p>
 
                 <img src="fotos/equipment-control-room.jpg"
-                    alt="The Studio B control room with the Toft console, outboard gear and monitors" class="section-img">
+                    alt="The Studio B control room with the Toft console, outboard gear and monitors"
+                    class="section-img">
 
                 <!-- RECORDING -->
                 <div class="gear-category" id="gear-recording">
@@ -202,7 +213,8 @@
                         <dd>Avantone Mixcube</dd>
                     </dl>
 
-                    <h5>Studio A <span class="gear-note">live recording room, large standalone room, iso booth</span></h5>
+                    <h5>Studio A <span class="gear-note">live recording room, large standalone room, iso booth</span>
+                    </h5>
                     <dl class="gear-group">
                         <dt>Mic preamps + EQs</dt>
                         <dd>Heritage Audio HA-73 EQ Elite</dd>
@@ -313,7 +325,8 @@
                         <dd>Butterfly string cajon by CajonStudio, Hungary</dd>
 
                         <dt>Percussion</dt>
-                        <dd>Shakers, woodblocks, guiros, lots of cowbells and beat rings, vibraslap, tambourine, Brazilian
+                        <dd>Shakers, woodblocks, guiros, lots of cowbells and beat rings, vibraslap, tambourine,
+                            Brazilian
                             cowbell, rainstick and more</dd>
 
                         <dt>Vintage electronic beat machines</dt>
@@ -702,8 +715,7 @@
                     <li>Tyler, the Creator</li>
                     <li>vastgoedmagnaat</li>
                     <li>Will and the People</li>
-                    <li>Zach Condon (Beirut)</li>
-                    <!-- more artists go here -->
+                    <li>Zach Condon (Beirut)</li> 
                 </ul>
             </div>
         </section>
@@ -758,13 +770,15 @@
                 <p>Record a karaoke song together with your group: perfect for bachelor parties, birthdays or family
                     gatherings. Sing the original lyrics or write your own version. You take the finished track home the
                     same day.</p>
-                <p>Plan one extra hour after the session for editing and mixing. You'll find the karaoke prices in the rates below.</p>
+                <p>Plan one extra hour after the session for editing and mixing. You'll find the karaoke prices in the
+                    rates below.</p>
             </div>
 
             <!-- RATES -->
             <div class="rates" id="rates">
                 <h3>Rates</h3>
-                <p class="section-intro">We have three rates, depending on where you are in your career: unsigned artists, independent labels, and major labels or companies. All instruments are included.</p>
+                <p class="section-intro">We have three rates, depending on where you are in your career: unsigned
+                    artists, independent labels, and major labels or companies. All instruments are included.</p>
                 <p class="price-note">All prices exclude 21% VAT.</p>
 
                 <!-- MAIN RATES -->
@@ -788,7 +802,8 @@
                                 <td>€130</td>
                             </tr>
                             <tr>
-                                <th scope="row">Studio A, no engineer<br><span class="rate-note">pre-production, rehearse &amp; record</span></th>
+                                <th scope="row">Studio A, no engineer<br><span class="rate-note">pre-production,
+                                        rehearse &amp; record</span></th>
                                 <td>€40 (€280)<br><span class="rate-note">min. 2 hours</span></td>
                                 <td>€55 (€375)</td>
                                 <td>€80</td>
@@ -819,10 +834,12 @@
                     <h4>Good to know</h4>
                     <ul class="rates-notes">
                         <li>Day rates run from 09:00 to 18:00. A day is 8 working hours.</li>
-                        <li><strong>Students and unsigned solo artists:</strong> 20% off recording with an engineer, Monday to Friday, 09:00–19:00, for bookings of 4 hours or more.</li>
+                        <li><strong>Students and unsigned solo artists:</strong> 20% off recording with an engineer,
+                            Monday to Friday, 09:00–19:00, for bookings of 4 hours or more.</li>
                         <li>Weekends: +20% (not for students and unsigned solo artists).</li>
                         <li>Nights from 21:00: +40%.</li>
-                        <li>By booking, you agree to our <a href="fotos/general-terms.pdf">general terms and conditions</a>.</li>
+                        <li>By booking, you agree to our <a href="fotos/general-terms.pdf">general terms and
+                                conditions</a>.</li>
                     </ul>
                 </div>
 
@@ -830,17 +847,25 @@
                 <div class="rates-block" id="rates-other">
                     <h4>Other services</h4>
                     <ul class="price-list">
-                        <li><span class="price-item">Voice-over with engineer (Studio A)</span> <span class="price">€110 per hour</span></li>
-                        <li><span class="price-item">Podcasts (Studio A)</span> <span class="price">€125 per hour</span></li>
-                        <li><span class="price-item">Writing camps (full studio, with engineer and gear)</span> <span class="price">€150 per hour · €1,050 per day · €1,500 for 12 hours round the clock</span></li>
-                        <li><span class="price-item">Film location, arts &amp; education</span> <span class="price">€70 per hour</span></li>
-                        <li><span class="price-item">Film location, commercial &amp; entertainment</span> <span class="price">€100 per hour</span></li>
+                        <li><span class="price-item">Voice-over with engineer (Studio A)</span> <span class="price">€110
+                                per hour</span></li>
+                        <li><span class="price-item">Podcasts (Studio A)</span> <span class="price">€125 per hour</span>
+                        </li>
+                        <li><span class="price-item">Writing camps (full studio, with engineer and gear)</span> <span
+                                class="price">€150 per hour · €1,050 per day · €1,500 for 12 hours round the
+                                clock</span></li>
+                        <li><span class="price-item">Film location, arts &amp; education</span> <span class="price">€70
+                                per hour</span></li>
+                        <li><span class="price-item">Film location, commercial &amp; entertainment</span> <span
+                                class="price">€100 per hour</span></li>
                     </ul>
 
                     <h5>Karaoke recording <span class="rate-note">minimum 2 hours</span></h5>
                     <ul class="price-list">
-                        <li><span class="price-item">Individuals</span> <span class="price">€40 per hour + €6 per person per hour + €40 final mix</span></li>
-                        <li><span class="price-item">Companies</span> <span class="price">€50 per hour + €10 per person per hour + €85 final mix</span></li>
+                        <li><span class="price-item">Individuals</span> <span class="price">€40 per hour + €6 per person
+                                per hour + €40 final mix</span></li>
+                        <li><span class="price-item">Companies</span> <span class="price">€50 per hour + €10 per person
+                                per hour + €85 final mix</span></li>
                     </ul>
 
                     <p>Gift vouchers are available too: just ask us.</p>
@@ -901,7 +926,8 @@
             <div class="about-block" id="team">
                 <h3>Our team</h3>
                 <p class="tagline">We try not to take ourselves too seriously, but our work as much as possible.</p>
-                <p class="section-intro">Our goal is to connect you with someone in our network who really gets your music,
+                <p class="section-intro">Our goal is to connect you with someone in our network who really gets your
+                    music,
                     here in Amsterdam or remotely.</p>
 
                 <div class="team-grid">
@@ -910,10 +936,13 @@
                         <img src="fotos/team-tim.jpg" alt="Portrait of Tim Visser" class="team-photo">
                         <h4>Tim Visser</h4>
                         <p class="team-role">Owner · all-round recording &amp; mixing engineer · producer</p>
-                        <p>Tim owns IJland Studio and works with artists in a DIY punk spirit. He plays guitar, bass, drums
-                            and percussion, is learning piano, sings and writes songs, and has a special love for recording
+                        <p>Tim owns IJland Studio and works with artists in a DIY punk spirit. He plays guitar, bass,
+                            drums
+                            and percussion, is learning piano, sings and writes songs, and has a special love for
+                            recording
                             vocals.</p>
-                        <p class="team-projects"><strong>Now working on:</strong> projects with Mitch Rowland, Arc de Soleil
+                        <p class="team-projects"><strong>Now working on:</strong> projects with Mitch Rowland, Arc de
+                            Soleil
                             and vastgoedmagnaat, and mixing a techno album with Rosati.</p>
                         <p class="team-projects"><strong>Own music:</strong> Tim Visser, De lange visser</p>
                     </article>
@@ -922,7 +951,8 @@
                         <img src="fotos/team-ahmad.jpg" alt="Portrait of Ahmad Mansour" class="team-photo">
                         <h4>Ahmad Mansour</h4>
                         <p class="team-role">Recording &amp; mixing engineer · FOH</p>
-                        <p>Ahmad loves hardcore punk, loud music and Middle Eastern music. He's a formally trained engineer
+                        <p>Ahmad loves hardcore punk, loud music and Middle Eastern music. He's a formally trained
+                            engineer
                             and has led the studio's sound since Tim took over in 2025. He also plays the oud.</p>
                         <p class="team-projects"><strong>Now working on:</strong> CLITTEBAND and Fed Up</p>
                         <p class="team-projects"><strong>Own music:</strong> bass in Snake Eater</p>
@@ -932,8 +962,10 @@
                         <img src="fotos/team-yianni.jpg" alt="Portrait of Yianni Adams" class="team-photo">
                         <h4>Yianni Adams <span class="team-location">Sydney · remote</span></h4>
                         <p class="team-role">Guitarist · producer · multi-instrumentalist</p>
-                        <p>Yianni works in R&amp;B, neo soul, funk, avant-garde and jazz, as a session musician, recording
-                            engineer and producer. He holds a Bachelor of Music from the Australian Institute of Music and
+                        <p>Yianni works in R&amp;B, neo soul, funk, avant-garde and jazz, as a session musician,
+                            recording
+                            engineer and producer. He holds a Bachelor of Music from the Australian Institute of Music
+                            and
                             is known for blending warm analog tones with modern production.</p>
                         <p class="team-projects"><strong>Own music:</strong> guitar in Kyoshi</p>
                     </article>
@@ -942,9 +974,11 @@
                         <img src="fotos/team-thomas.jpg" alt="Portrait of Thomas Olivier" class="team-photo">
                         <h4>Thomas Olivier</h4>
                         <p class="team-role">Folk specialist · bluegrass, Americana, chamber pop</p>
-                        <p>A former punk rocker in Human Alert, Thomas now plays banjo, mandolin, guitar and double bass. He
+                        <p>A former punk rocker in Human Alert, Thomas now plays banjo, mandolin, guitar and double
+                            bass. He
                             has worked with Levon Helm and Lisa O'Neill.</p>
-                        <p class="team-projects"><strong>Recent work:</strong> albums for Emma Wijdeveld and Timo de Jong
+                        <p class="team-projects"><strong>Recent work:</strong> albums for Emma Wijdeveld and Timo de
+                            Jong
                         </p>
                         <p class="team-projects"><strong>Own music:</strong> Hackensaw Boys, Leadbeaters</p>
                     </article>
