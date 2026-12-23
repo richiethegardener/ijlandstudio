@@ -6,11 +6,62 @@
     --space-side: clamp(20px, 4vw, 56px);
     --space-section: clamp(40px, 5vw, 72px);
 }
+
+html {
+    scroll-padding-top: 100px;
+}
+
 body {
-    background-color: rgb(127, 127, 196); /* temporary */
+    margin: 0;
+    background-color: #000000;
+    background-image: url("fotos/home.jpeg");
+    background-size: cover;
+    background-attachment: fixed;
     color: #E8E6E1;
     font-family: "Barlow", sans-serif;
-    margin: 0;
+}
+
+h2 {
+    color: #F5C542;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+    font-size: clamp(44px, 5vw, 72px);
+    line-height: 0.95;
+    margin: 0 0 10px;
+}
+
+h3,
+h4 {
+    color: #CDB78C;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 24px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+a {
+    color: #F5C542;
+    text-underline-offset: 4px;
+}
+
+a:hover {
+    color: #E8E6E1;
+}
+
+a:focus-visible {
+    outline: 2px solid #F5C542;
+    outline-offset: 3px;
+}
+
+#home > *,
+#studios > * {
+    position: relative;
+    z-index: 1;
+}
+
+.section-intro {
+    max-width: 52ch;
 }
 
 
@@ -20,8 +71,6 @@ body {
 
 .site-header {
     display: flex;
-    flex-wrap: wrap;
-    justify-content: space-between;
     align-items: center;
     gap: 16px;
     padding: 18px var(--space-side);
@@ -36,30 +85,41 @@ body {
 
 
 /*==============================
-  MENU BUTTON (☰)
+  HERO
 ==============================*/
 
-.menu-toggle {
-    width: 48px;
-    height: 48px;
+.hero {
     display: flex;
     flex-direction: column;
-    justify-content: center;
-    align-items: center;
-    gap: 5px;
-    padding: 0;
-    background-color: #1C1D1F;
-    border: 1px solid #3A3C40;
-    border-radius: 10px;
-    cursor: pointer;
+    justify-content: flex-end;
+    background-image: linear-gradient(to bottom,
+            rgba(0, 0, 0, 0) 35%,
+            rgba(0, 0, 0, 0.9) 100%), url("fotos/hero.png");
+    background-position: center;
+    background-size: cover;
+    height: 400px;
 }
 
-.menu-toggle span {
-    display: block;
-    width: 20px;
-    height: 2px;
-    background-color: #E8E6E1;
+.intro {
+    padding: 0 var(--space-side) 10px;
 }
+
+.intro h1 {
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 700;
+    font-size: clamp(25px, 7.4vw, 45px);
+    line-height: 0.92;
+    margin: 0 0 10px;
+}
+
+.intro p {
+    font-size: 19px;
+     max-width: 60ch;
+    line-height: 1.6;
+    margin: 0;
+}
+
+
 
 
 /*==============================
@@ -67,13 +127,22 @@ body {
 ==============================*/
 
 .main-nav {
-    width: 100%;
+    position: sticky;
+    top: 0;
+    z-index: 10;
+    background-image:
+        linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
+        url("fotos/console.jpeg");
+    background-size: cover;
+    background-position: center 40%;
+    border-top: 1px solid #2E3033;
+    border-bottom: 1px solid #2E3033;
 }
 
 .main-nav ul {
     list-style: none;
-    margin: 16px 0 0;
-    padding: 0;
+    margin: 0;
+    padding: 20px var(--space-side);
     display: grid;
     grid-template-columns: repeat(5, minmax(0, 1fr));
     gap: 12px;
@@ -81,37 +150,64 @@ body {
 
 .main-nav a {
     display: block;
-    padding: 6px 4px;
-    border-radius: 4px;
-    background-color: #E8E6E1;
-    color: #121314;
+    padding: 10px 6px;
+    border: 1px solid rgba(232, 230, 225, 0.35);
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.55);
+    backdrop-filter: blur(4px);
+    color: #E8E6E1;
     font-family: "Barlow Condensed", sans-serif;
     font-weight: 600;
     font-size: 20px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
     text-align: center;
     text-decoration: none;
     white-space: nowrap;
-    overflow: hidden;
-    text-overflow: ellipsis;
+    transition: background-color 0.25s, color 0.25s, border-color 0.25s;
 }
 
 .main-nav a:hover,
-.main-nav a:focus-visible {
+.main-nav a:focus-visible,
+.main-nav a.active {
     background-color: #F5C542;
+    border-color: #F5C542;
+    color: #121314;
 }
 
-.main-nav .book {
-    background-color: #E5533D;
-    color: #FFFFFF;
-}
-
-/* Small screens: 2 columns for now, until the ☰ button works */
+/* Phones: one row to swipe */
 @media (max-width: 700px) {
     .main-nav ul {
-        grid-template-columns: repeat(2, minmax(0, 1fr));
+        display: flex;
+        overflow-x: auto;
+        scroll-snap-type: x mandatory;
+        scrollbar-width: none;
+        padding: 14px var(--space-side);
+        gap: 10px;
+    }
+
+    .main-nav li {
+        flex: 0 0 auto;
+        scroll-snap-align: start;
+    }
+
+    .main-nav a {
+        padding: 10px 18px;
+        font-size: 18px;
+    }
+
+    .why ul {
+        padding-left: 20px;
+    }
+
+        .why ul {
+        padding-left: 20px;
+    }
+
+    html {
+        scroll-padding-top: 85px;
     }
 }
-
 
 /*==============================
   SECTIONS (shared)
@@ -119,4 +215,265 @@ body {
 
 main section {
     padding: var(--space-section) var(--space-side);
+    scroll-margin-top: calc(var(--space-section) * -1 + 10px);
+}
+
+
+/*==============================
+  SECTION: HOME
+==============================*/
+
+#home {
+    position: relative;
+     background-color: #000000;
+}
+
+#home::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+transform: translateY(-50%);
+    width: 45%;
+    aspect-ratio: 2 / 3;
+    background-image: url("fotos/mic.jpeg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    opacity: 0.6;
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+.intro2 p,
+.why li {
+    font-size: 18px;
+    line-height: 1.6;
+    color: #C9CBCE;
+    max-width: 52ch;
+}
+
+
+/*==============================
+  GALLERIES (home, studios, services)
+==============================*/
+
+.gallery {
+    display: flex;
+    gap: 16px;
+    margin: 32px 0;
+    padding-bottom: 8px;
+    overflow-x: auto;
+    scroll-snap-type: x mandatory;
+    scrollbar-width: none;
+}
+
+.gallery-item {
+    flex: 0 0 min(80%, 420px);
+    margin: 0;
+    padding: 10px;
+    background-color: rgba(18, 19, 20, 0.85);
+    border: 1px solid #2E3033;
+    border-radius: 10px;
+    scroll-snap-align: start;
+}
+
+.gallery-img {
+    display: block;
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+/*==============================
+  SECTION: STUDIOS
+==============================*/
+
+
+
+#studios {
+    position: relative;
+}
+
+#studios p,
+#studios li {
+    max-width: 52ch;
+}
+
+#studios::before {
+    content: "";
+    position: absolute;
+    top: 42%;
+transform: translateY(-58%);
+    right: 0;
+    width: 55%;
+    aspect-ratio: 3 / 2;
+    background-image: url("fotos/console.jpeg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at 70% 30%, black 25%, transparent 70%);
+    opacity: 0.7;
+    z-index: 0;
+    pointer-events: none;
+}
+
+.gear-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(260px, 1fr));
+    gap: 24px 40px;
+    margin-top: 24px;
+}
+.gear-category {
+    background-color: rgba(18, 19, 20, 0.85);
+    border: 1px solid #2E3033;
+    border-radius: 10px;
+    padding: 20px 22px;
+}
+
+.gear-category h4 {
+    font-size: 20px;
+    margin: 0 0 14px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #3A3C40;
+}
+
+.gear-group dt {
+    margin-top: 14px;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9A9C9F;
+}
+
+.gear-group dd,
+.gear-list li {
+    margin: 4px 0 0;
+    font-size: 16px;
+    line-height: 1.45;
+    color: #C9CBCE;
+}
+
+.gear-list {
+    padding-left: 18px;
+}
+
+.gear-details summary {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    margin-top: 32px;
+    padding: 14px 24px;
+    border: 1px solid #F5C542;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.6);
+    color: #F5C542;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 20px;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    cursor: pointer;
+    list-style: none;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+/* hide the default triangle (Safari) */
+.gear-details summary::-webkit-details-marker {
+    display: none;
+}
+
+/* our own arrow */
+.gear-details summary::after {
+    content: "▾";
+    transition: transform 0.25s;
+}
+
+.gear-details[open] summary::after {
+    transform: rotate(180deg);
+}
+
+.gear-details summary:hover,
+.gear-details summary:focus-visible {
+    background-color: #F5C542;
+    color: #121314;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/*==============================
+  BACK TO TOP
+==============================*/
+
+html {
+    scroll-behavior: smooth;
+}
+
+.to-top {
+    position: fixed;
+    right: 24px;
+    bottom: 96px;
+    z-index: 20;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 48px;
+    height: 48px;
+    border: 1px solid #F5C542;
+    border-radius: 6px;
+    background-color: rgba(0, 0, 0, 0.6);
+    backdrop-filter: blur(4px);
+    color: #F5C542;
+    font-size: 22px;
+    text-decoration: none;
+    transition: background-color 0.25s, color 0.25s;
+}
+
+.to-top:hover,
+.to-top:focus-visible {
+    background-color: #F5C542;
+    color: #121314;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
 }

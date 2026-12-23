@@ -5,12 +5,10 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>IJland Studio</title>
-    <link rel="stylesheet" href="ijland.css">
     <link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:
-wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:
-wght@500&display=swap" rel="stylesheet">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="ijland.css">
 </head>
 
 <body>
@@ -20,97 +18,91 @@ wght@500&display=swap" rel="stylesheet">
         <a href="#home" class="logo">
             <img src="fotos/logo.png" alt="IJland Studio logo">
         </a>
-
-        <button class="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open menu">
-            <span></span>
-            <span></span>
-            <span></span>
-        </button>
-
-        <nav id="main-nav" class="main-nav">
-            <ul>
-                <li><a href="#studios">Studios</a></li>
-                <li><a href="#services">Services &amp; Rates</a></li>
-                <li><a href="#about">About</a></li>
-                <li><a href="#references">References</a></li>
-                <li><a href="https://wa.me/31XXXXXXXXX" class="book" 
-                    target="_blank" rel="noopener">Book a session</a></li>
-            </ul>
-        </nav>
     </header>
+
+    <!-- ===== HERO: photo is a CSS background ===== -->
+    <div class="hero">
+        <div class="intro">
+            <h1>Music recording studio in Amsterdam since 1980</h1>
+            <p>IJland Studio is an excellent recording studio disguised as the room you wish you had attached to your house.</p>
+        </div>
+    </div>
+
+    <!-- ===== CONSOLE NAV: always visible ===== -->
+    <nav id="main-nav" class="main-nav">
+        <ul>
+            <li><a href="#studios">Studios</a></li>
+            <li><a href="#services">Services</a></li>
+            <li><a href="#team">Team</a></li>
+            <li><a href="#rates">Rates</a></li>
+            <li><a href="#references">References</a></li>
+        </ul>
+    </nav>
 
     <!-- ===== MAIN: one section visible at a time ===== -->
     <main>
 
-        <!-- HOME -->
+        <!-- ==================== HOME ==================== -->
         <section id="home" class="page">
-            <img src="fotos/studio-hero.jpg"
-                alt="The main recording room at IJland Studio, full of instruments and vintage gear" class="hero-img">
 
-            <h1>Music recording studio in Amsterdam since 1980</h1>
-            <p class="tagline">IJland Studio is an excellent recording studio disguised as the room you wish you had
-                attached to your house.</p>
+            <div class="block intro2">
+                <p>A relaxed and funky looking place filled with great instruments, vintage analog gear and loads of stories to spark your creativity. Whether you want to collaborate with someone from our team or work by yourself, we're here to support you in whatever works best for you.</p>
+                <p>Add to that great acoustics, a special rate for unsigned artists and a bar/restaurant attached, IJland Studio carries the vibe of a recording studio from the good old days where you can experiment, be free, have fun and seriously create.</p>
+                <p>We hope you like it as much as we do.</p>
+            </div>
 
-            <p>A relaxed and funky looking place filled with great instruments, vintage analog gear and loads of stories
-                to spark your creativity. Whether you want to collaborate with someone from our team or work by
-                yourself, we're here to support you in whatever works best for you.</p>
-
-            <p>Add to that great acoustics, a special rate for unsigned artists and a bar/restaurant attached, IJland
-                Studio carries the vibe of a recording studio from the good old days where you can experiment, be free,
-                have fun and seriously create.</p>
-
-            <p>We hope you like it as much as we do.</p>
-
-            <div class="why">
+            <div class="block why">
                 <h2>Why IJland Studio?</h2>
                 <ul>
-                    <li>Relaxed and attractive atmosphere in a century old historical building. The joy of creating
-                        music together and capturing the energy of the performance has been key to our way of working
-                        for over 40 years.</li>
-                    <li>Honest and open communication. If we don't think we can achieve what you're looking for we won't
-                        pursue it. If we do, we'll do everything we can, closely with you.</li>
-                    <li>We love what we do, and feel fortunate doing so every day, with every project, treating everyone
-                        equally as important. We always go the extra mile. Love for music, people and connection is our
-                        main drive.</li>
-                    <li>Amazing acoustics, designed by old materials and chance, that gives life to instruments and a
-                        true sound to productions. Combined with beautiful analogue gear and dedicated craftsmanship we
-                        deliver the real studio deal.</li>
-                    <li>We have a great collection of instruments that are inspiring and enable you to travel light, or
-                        with nothing at all. <a href="#studios">Check our equipment.</a></li>
-                    <li>Perfect light: want purple lights, red, blue, or everything in between? Performances thrive on
-                        good lighting. Our studio is decked out with the Philips Hue system, which enables you to set
-                        the mood as you want it.</li>
-                    <li>All the facilities you need: restaurant Fosco is located above the studio and serves great food
-                        and drinks, even served at the studio itself! Also there's a shopping centre with a supermarket,
-                        liquor store etc. across one side of the crossroad and the Hoxton Lloyd Hotel on the other (ask
-                        us about discounted stays).</li>
-                    <li>Easy to reach yet central location. The old Eastern Docklands are 6 minutes by tram from Central
-                        Station, 15 from the heart of the city centre, 5 minutes off the main highway. With place to
-                        unload gear in front and cheap parking close by. <a href="#about">Read more in the about
-                            section.</a></li>
+                    <li>Relaxed and attractive atmosphere in a century old historical building. The joy of creating music together and capturing the energy of the performance has been key to our way of working for over 40 years.</li>
+                    <li>Honest and open communication. If we don't think we can achieve what you're looking for we won't pursue it. If we do, we'll do everything we can, closely with you.</li>
+                    <li>We love what we do, and feel fortunate doing so every day, with every project, treating everyone equally as important. We always go the extra mile. Love for music, people and connection is our main drive.</li>
+                    <li>Amazing acoustics, designed by old materials and chance, that gives life to instruments and a true sound to productions. Combined with beautiful analogue gear and dedicated craftsmanship we deliver the real studio deal.</li>
+                    <li>We have a great collection of instruments that are inspiring and enable you to travel light, or with nothing at all. <a href="#gear">Check our equipment.</a></li>
+                    <li>Perfect light: want purple lights, red, blue, or everything in between? Performances thrive on good lighting. Our studio is decked out with the Philips Hue system, which enables you to set the mood as you want it.</li>
+                    <li>All the facilities you need: restaurant Fosco is located above the studio and serves great food and drinks, even served at the studio itself! Also there's a shopping centre with a supermarket, liquor store etc. across one side of the crossroad and the Hoxton Lloyd Hotel on the other (ask us about discounted stays).</li>
+                    <li>Easy to reach yet central location. The old Eastern Docklands are 6 minutes by tram from Central Station, 15 from the heart of the city centre, 5 minutes off the main highway. With place to unload gear in front and cheap parking close by. <a href="#location">Read how to get here.</a></li>
                 </ul>
+            </div>
+
+            <!-- GALLERY: swipe left / right -->
+            <div class="gallery" id="gallery-home" aria-label="Photos of IJland Studio">
+                <figure class="gallery-item">
+                    <img src="fotos/studio1.jpeg" alt="The live room at IJland Studio" class="gallery-img" loading="lazy">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="fotos/studio3.jpeg" alt="Vintage gear in the control room" class="gallery-img" loading="lazy">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="fotos/studio2.jpeg" alt="Instruments ready for a session" class="gallery-img" loading="lazy">
+                </figure>
             </div>
         </section>
 
-        <!-- STUDIOS -->
+        <!-- ==================== STUDIOS ==================== -->
         <section id="studios" class="page">
             <h2>Studios</h2>
-            <p class="section-intro">IJland has two rooms, Studio A and Studio B. Use them together for a classic
-                full-studio recording, with B as the control room and A as the live room, or book them separately as two
-                standalone rooms for smaller sessions. See the full equipment list below, and our <a
-                    href="#services">rates</a>.</p>
+            <p class="section-intro">IJland has two rooms, Studio A and Studio B. Use them together for a classic full-studio recording, with B as the control room and A as the live room, or book them separately as two standalone rooms for smaller sessions. See the full equipment list below, and our <a href="#rates">rates</a>.</p>
+
+            <!-- GALLERY: swipe left / right -->
+            <div class="gallery" id="gallery-studios" aria-label="Photos of the studios">
+                <figure class="gallery-item">
+                    <img src="fotos/studio2.jpeg" alt="Studio A, the large live room with the iso booth windows" class="gallery-img" loading="lazy">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="fotos/studio1.jpeg" alt="Studio B, the control room with the Toft console and the vocal booth" class="gallery-img" loading="lazy">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="fotos/studio3.jpeg" alt="The Studio B control room with the Toft console, outboard gear and monitors" class="gallery-img" loading="lazy">
+                </figure>
+            </div>
 
             <div class="studios-grid">
 
-                <article class="studio" id="studio-a">
-                    <img src="fotos/studio-a.jpg" alt="Studio A, the large live room with the iso booth windows"
-                        class="studio-img">
+                <article class="block studio" id="studio-a">
                     <h3>Studio A</h3>
                     <p class="studio-role">Recording, production &amp; mixing · live room</p>
-                    <p>A recording, production and mixing room with a large iso booth. Its many windows let the artists
-                        and the engineer see each other while they play. Every instrument gets its own clean signal, so
-                        you can redo or edit a single part without touching the rest. When you book the full studio,
-                        this is the live room.</p>
+                    <p>A recording, production and mixing room with a large iso booth. Its many windows let the artists and the engineer see each other while they play. Every instrument gets its own clean signal, so you can redo or edit a single part without touching the rest. When you book the full studio, this is the live room.</p>
 
                     <h4>Highlights</h4>
                     <ul class="gear-list">
@@ -126,14 +118,10 @@ wght@500&display=swap" rel="stylesheet">
                     </ul>
                 </article>
 
-                <article class="studio" id="studio-b">
-                    <img src="fotos/studio-b.jpg"
-                        alt="Studio B, the control room with the Toft console and the vocal booth" class="studio-img">
+                <article class="block studio" id="studio-b">
                     <h3>Studio B</h3>
                     <p class="studio-role">Production &amp; mixing · vocal booth · control room</p>
-                    <p>A standalone production and mixing room with a vocal booth and top-notch preamps. Perfect for
-                        smaller sessions, mixing and producing. When you book the full studio, this is the control room
-                        for Studio A.</p>
+                    <p>A standalone production and mixing room with a vocal booth and top-notch preamps. Perfect for smaller sessions, mixing and producing. When you book the full studio, this is the control room for Studio A.</p>
 
                     <h4>Highlights</h4>
                     <ul class="gear-list">
@@ -157,16 +145,11 @@ wght@500&display=swap" rel="stylesheet">
 
             <!-- FULL EQUIPMENT LIST: opens and closes, no JS needed -->
             <details class="gear-details" id="gear">
-                <summary>Show the full equipment list</summary>
-                <p class="section-intro">We focus on vintage gear: Siemens V276 preamps and W295b EQs, the famous drum
-                    sound
-                    of the room through our Toft ATB console, and a Tascam 80-8 tape machine. All instruments are
-                    available
-                    for you to use, at all times.</p>
+                <summary>Full equipment list</summary>
+                <p class="section-intro">We focus on vintage gear: Siemens V276 preamps and W295b EQs, the famous drum sound of the room through our Toft ATB console, and a Tascam 80-8 tape machine. All instruments are available for you to use, at all times.</p>
 
-                <img src="fotos/equipment-control-room.jpg"
-                    alt="The Studio B control room with the Toft console, outboard gear and monitors"
-                    class="section-img">
+                <!-- the categories sit side by side in columns -->
+                <div class="gear-grid">
 
                 <!-- RECORDING -->
                 <div class="gear-category" id="gear-recording">
@@ -522,17 +505,300 @@ wght@500&display=swap" rel="stylesheet">
                     </dl>
                 </div>
 
+                </div>
             </details>
         </section>
 
-        <!-- REFERENCES (releases + artists) -->
+        <!-- ==================== SERVICES ==================== -->
+        <section id="services" class="page">
+            <h2>Services</h2>
+
+            <div class="block service" id="service-approach">
+                <h3>How we approach producing music</h3>
+                <p class="section-intro">We work closely with you without pushing our own ideas. It's your music: our job is to give you a space where it can grow. No egos, no fixed ideas.</p>
+            </div>
+
+            <!-- GALLERY: swipe left / right -->
+            <div class="gallery" id="gallery-services" aria-label="Photos of sessions at IJland Studio">
+                <figure class="gallery-item">
+                    <img src="fotos/studio2.jpeg" alt="A band recording live together in Studio A" class="gallery-img" loading="lazy">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="fotos/studio3.jpeg" alt="The isolated vocal booth with a microphone set up" class="gallery-img" loading="lazy">
+                </figure>
+                <figure class="gallery-item">
+                    <img src="fotos/studio1.jpeg" alt="A mixing session at the console" class="gallery-img" loading="lazy">
+                </figure>
+            </div>
+
+            <div class="block service" id="service-recording">
+                <h3>Recording</h3>
+                <p>We're all about capturing the feel and the performance of the moment, just like at a live show. The studio is set up for recording bands live, with great acoustics for drums and a large isolation booth for guitar amps. Our analog gear is chosen for a full, rich sound. You can fix a note in editing, but not a performance.</p>
+            </div>
+
+            <div class="block service" id="service-production">
+                <h3>Production</h3>
+                <p>Want help building a song from the ground up, or some fresh ideas for the arrangement? We have a network of musicians to call on, and our own team are working musicians too.</p>
+            </div>
+
+            <div class="block service" id="service-preproduction">
+                <h3>Pre-production</h3>
+                <p>An affordable space to write, rehearse and experiment with all our instruments, for less than a night out. With our Hearback system everyone gets their own mixer and headphones, and you can record into your own DAW and take the tracks home to edit. See the <a href="#rates">rates</a>.</p>
+            </div>
+
+            <div class="block service" id="service-voice">
+                <h3>Voice-over &amp; podcasts</h3>
+                <p>A soundproofed room with great mics and acoustics, plus an isolated vocal booth. Sessions can be run by one of our engineers, by someone you bring, or by yourself. Working remotely? We connect through Zoom, Source-Connect or Audiomovers ListenTo.</p>
+            </div>
+
+            <div class="block service" id="service-karaoke">
+                <h3>Karaoke recording with a party</h3>
+                <p>Record a karaoke song together with your group: perfect for bachelor parties, birthdays or family gatherings. Sing the original lyrics or write your own version. You take the finished track home the same day.</p>
+                <p>Plan one extra hour after the session for editing and mixing. You'll find the karaoke prices in the <a href="#rates-other">rates</a>.</p>
+            </div>
+        </section>
+
+        <!-- ==================== TEAM (team + history + location) ==================== -->
+        <section id="team" class="page">
+
+            <!-- TEAM -->
+            <h2>Team</h2>
+
+            <div class="block team-intro">
+                <p class="section-intro">Our team is diverse and specialised, and works across many genres. We look for the right fit with every artist, because the most important thing is that you feel at ease with the space and the people around you.</p>
+                <p class="tagline">We try not to take ourselves too seriously, but our work as much as possible.</p>
+                <p>Our goal is to connect you with someone in our network who really gets your music, here in Amsterdam or remotely.</p>
+            </div>
+
+                <div class="team-grid">
+
+                    <article class="team-member" id="team-tim">
+                        <img src="fotos/team-tim.jpg" alt="Portrait of Tim Visser" class="team-photo">
+                        <h4>Tim Visser</h4>
+                        <p class="team-role">Owner · all-round recording &amp; mixing engineer · producer</p>
+                        <p>Tim owns IJland Studio and works with artists in a DIY punk spirit. He plays guitar, bass,
+                            drums
+                            and percussion, is learning piano, sings and writes songs, and has a special love for
+                            recording
+                            vocals.</p>
+                        <p class="team-projects"><strong>Now working on:</strong> projects with Mitch Rowland, Arc de
+                            Soleil
+                            and vastgoedmagnaat, and mixing a techno album with Rosati.</p>
+                        <p class="team-projects"><strong>Own music:</strong> Tim Visser, De lange visser</p>
+                    </article>
+
+                    <article class="team-member" id="team-ahmad">
+                        <img src="fotos/team-ahmad.jpg" alt="Portrait of Ahmad Mansour" class="team-photo">
+                        <h4>Ahmad Mansour</h4>
+                        <p class="team-role">Recording &amp; mixing engineer · FOH</p>
+                        <p>Ahmad loves hardcore punk, loud music and Middle Eastern music. He's a formally trained
+                            engineer
+                            and has led the studio's sound since Tim took over in 2025. He also plays the oud.</p>
+                        <p class="team-projects"><strong>Now working on:</strong> CLITTEBAND and Fed Up</p>
+                        <p class="team-projects"><strong>Own music:</strong> bass in Snake Eater</p>
+                    </article>
+
+                    <article class="team-member" id="team-yianni">
+                        <img src="fotos/team-yianni.jpg" alt="Portrait of Yianni Adams" class="team-photo">
+                        <h4>Yianni Adams <span class="team-location">Sydney · remote</span></h4>
+                        <p class="team-role">Guitarist · producer · multi-instrumentalist</p>
+                        <p>Yianni works in R&amp;B, neo soul, funk, avant-garde and jazz, as a session musician,
+                            recording
+                            engineer and producer. He holds a Bachelor of Music from the Australian Institute of Music
+                            and
+                            is known for blending warm analog tones with modern production.</p>
+                        <p class="team-projects"><strong>Own music:</strong> guitar in Kyoshi</p>
+                    </article>
+
+                    <article class="team-member" id="team-thomas">
+                        <img src="fotos/team-thomas.jpg" alt="Portrait of Thomas Olivier" class="team-photo">
+                        <h4>Thomas Olivier</h4>
+                        <p class="team-role">Folk specialist · bluegrass, Americana, chamber pop</p>
+                        <p>A former punk rocker in Human Alert, Thomas now plays banjo, mandolin, guitar and double
+                            bass. He
+                            has worked with Levon Helm and Lisa O'Neill.</p>
+                        <p class="team-projects"><strong>Recent work:</strong> albums for Emma Wijdeveld and Timo de
+                            Jong
+                        </p>
+                        <p class="team-projects"><strong>Own music:</strong> Hackensaw Boys, Leadbeaters</p>
+                    </article>
+
+                </div>
+
+            <!-- HISTORY -->
+            <h2 id="history">Our history</h2>
+
+            <div class="block about-block" id="about-history">
+                <img src="fotos/hero.png" alt="The historic building of IJland Studio in the Eastern Docklands" class="photo">
+                <p>The studio lives in the Eastern Docklands, once the shipping area of the Royal Dutch Lloyd. Our building was the Ontsmettingsgebouw, a quarantine building for migrants and goods. The live room used to be the coal-heating area, and Studio A was the laundry.</p>
+
+                <ol class="timeline">
+                    <li>
+                        <span class="timeline-year">Squat era</span>
+                        <p>When the shipyards were abandoned and the buildings fell apart, Amsterdam squatters moved in.
+                            Punk rockers built a basement studio out of Salvation Army materials.</p>
+                    </li>
+                    <li>
+                        <span class="timeline-year">1985</span>
+                        <p>The studio starts as Studio Zwembad ("Swimming Pool"), named after its water problems, in the
+                            heart of the punk scene around Raggende Manne. Once the water was fixed, it became IJland
+                            Studio, and its strong drum sound turned it into a professional studio.</p>
+                    </li>
+                    <li>
+                        <span class="timeline-year">2005</span>
+                        <p>Remko Schouten, Pavement's live engineer for almost twenty years, settles at IJland. Credits
+                            include Stephen Malkmus's <cite>Wig Out at Jagbags</cite>.</p>
+                    </li>
+                    <li>
+                        <span class="timeline-year">2018</span>
+                        <p>Tim Visser starts recording here. He builds an isolation booth in the live room and a vocal
+                            booth in Studio A, and adds a wooden floor, extra windows and see-through doors between four
+                            spaces.</p>
+                    </li>
+                    <li>
+                        <span class="timeline-year">2024</span>
+                        <p>Tim takes over the studio, encouraging hybrid and DIY production between home and studio.</p>
+                    </li>
+                </ol>
+            </div>
+
+            <!-- LOCATION -->
+            <h2 id="location">Where we are</h2>
+
+            <div class="about-block" id="about-location">
+                <p>IJland Studio is in the city centre, a short walk from the IJ. The Brazilië shopping centre is right across the street, bar and diner Fosco (with a terrace) is directly above the studio, and the Hoxton Lloyd Hotel is in the building next door. You can make music here 24/7, and there's a kitchen and lounge to cook and eat together.</p>
+            </div>
+
+            <div id="directions">
+                <h3>How to get here</h3>
+
+                <h4>By public transport</h4>
+                <ul>
+                    <li>Tram 26 from Amsterdam Central Station: about 6 minutes to Rietlandpark, then a one-minute walk.
+                    </li>
+                    <li>Tram 7 from Leidseplein: about 15 minutes to Rietlandpark.</li>
+                </ul>
+
+                <h4>By car</h4>
+                <p>Take exit S114 off the A10 ring road and follow the signs for Centrum. After the Piet Hein tunnel,
+                    turn right at the traffic lights, then right again onto Oostelijke Handelskade. The studio is about
+                    300 m down on the right: opposite the Jumbo, next to the Lloyd Hotel, in the same building as
+                    Café-bar Fosco. Look for the Peroni sign on the corner. Cars and taxis can stop in front to load and
+                    unload gear.</p>
+
+                <h4>Parking</h4>
+                <ul>
+                    <li><strong>Underground garage under Brazilië:</strong> first 1.5 hours free, then €3 per hour.
+                        Closes at 22:00.</li>
+                    <li><strong>Staying longer than a day?</strong> P+R Zeeburg, a five-minute drive away, costs €6 per
+                        day. From there, tram 26 takes you one stop to Rietlandpark.</li>
+                </ul>
+            </div>
+        </section>
+
+        <!-- ==================== RATES ==================== -->
+        <section id="rates" class="page">
+            <h2>Rates</h2>
+            <p class="section-intro">We have three rates, depending on where you are in your career: unsigned artists, independent labels, and major labels or companies. All instruments are included.</p>
+            <p class="price-note">All prices exclude 21% VAT.</p>
+
+                <!-- MAIN RATES -->
+                <div class="block rates-block" id="rates-main">
+                    <h4>Studio rates</h4>
+                    <table class="rates-table">
+                        <caption>Hourly rate, with the day rate (8 hours) in brackets</caption>
+                        <thead>
+                            <tr>
+                                <th scope="col">Booking</th>
+                                <th scope="col">Unsigned artists</th>
+                                <th scope="col">Independent labels</th>
+                                <th scope="col">Major labels / companies</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr>
+                                <th scope="row">Recording with engineer</th>
+                                <td>€65 (€450)</td>
+                                <td>€85 (€515)</td>
+                                <td>€130</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Studio A, no engineer<br><span class="rate-note">pre-production,
+                                        rehearse &amp; record</span></th>
+                                <td>€40 (€280)<br><span class="rate-note">min. 2 hours</span></td>
+                                <td>€55 (€375)</td>
+                                <td>€80</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Studio B, no engineer</th>
+                                <td>€30 (€210)<br><span class="rate-note">min. 2 hours</span></td>
+                                <td>€40 (€280)</td>
+                                <td>€60</td>
+                            </tr>
+                            <tr>
+                                <th scope="row">Full studio (A + B), no engineer</th>
+                                <td>€50 (€350)</td>
+                                <td>€70 (€465)</td>
+                                <td>€100</td>
+                            </tr>
+                        </tbody>
+                    </table>
+
+                    <ul class="rates-extras">
+                        <li>Add an engineer to a studio-only booking (unsigned artists): +€40</li>
+                        <li>Mixing (unsigned artists): €50 per hour, or an estimate per project</li>
+                    </ul>
+                </div>
+
+                <!-- GOOD TO KNOW -->
+                <div class="block rates-block" id="rates-notes">
+                    <h4>Good to know</h4>
+                    <ul class="rates-notes">
+                        <li>Day rates run from 09:00 to 18:00. A day is 8 working hours.</li>
+                        <li><strong>Students and unsigned solo artists:</strong> 20% off recording with an engineer,
+                            Monday to Friday, 09:00–19:00, for bookings of 4 hours or more.</li>
+                        <li>Weekends: +20% (not for students and unsigned solo artists).</li>
+                        <li>Nights from 21:00: +40%.</li>
+                        <li>By booking, you agree to our <a href="fotos/general-terms.pdf">general terms and
+                                conditions</a>.</li>
+                    </ul>
+                </div>
+
+                <!-- OTHER SERVICES -->
+                <div class="block rates-block" id="rates-other">
+                    <h4>Other services</h4>
+                    <ul class="price-list">
+                        <li><span class="price-item">Voice-over with engineer (Studio A)</span> <span class="price">€110
+                                per hour</span></li>
+                        <li><span class="price-item">Podcasts (Studio A)</span> <span class="price">€125 per hour</span>
+                        </li>
+                        <li><span class="price-item">Writing camps (full studio, with engineer and gear)</span> <span
+                                class="price">€150 per hour · €1,050 per day · €1,500 for 12 hours round the
+                                clock</span></li>
+                        <li><span class="price-item">Film location, arts &amp; education</span> <span class="price">€70
+                                per hour</span></li>
+                        <li><span class="price-item">Film location, commercial &amp; entertainment</span> <span
+                                class="price">€100 per hour</span></li>
+                    </ul>
+
+                    <h5>Karaoke recording <span class="rate-note">minimum 2 hours</span></h5>
+                    <ul class="price-list">
+                        <li><span class="price-item">Individuals</span> <span class="price">€40 per hour + €6 per person
+                                per hour + €40 final mix</span></li>
+                        <li><span class="price-item">Companies</span> <span class="price">€50 per hour + €10 per person
+                                per hour + €85 final mix</span></li>
+                    </ul>
+
+                    <p>Gift vouchers are available too: just ask us.</p>
+                </div>
+        </section>
+
+        <!-- ==================== REFERENCES ==================== -->
         <section id="references" class="page">
             <h2>References</h2>
-            <p class="section-intro">Every track here was recorded, at least partly, at IJland Studio, and most were
-                mixed by one of our engineers. Curious about the production? Just ask us.</p>
+            <p class="section-intro">Every track here was recorded, at least partly, at IJland Studio, and most were mixed by one of our engineers. Curious about the production? Just ask us.</p>
 
-            <!-- RELEASES -->
-            <div class="releases" id="releases">
+            <div class="block releases" id="releases">
                 <h3>Releases</h3>
                 <div class="releases-grid">
                     <article class="release" id="release-1">
@@ -668,11 +934,9 @@ wght@500&display=swap" rel="stylesheet">
                 </div>
             </div>
 
-            <!-- ARTISTS -->
-            <div class="artists" id="artists">
+            <div class="block artists" id="artists">
                 <h3>Artists</h3>
-                <p>From 50 Cent to Ryley Walker, local favourites and first-timers: here's a selection of artists who
-                    had some good times at IJland Studio.</p>
+                <p>From 50 Cent to Ryley Walker, local favourites and first-timers: here's a selection of artists who had some good times at IJland Studio.</p>
                 <ul class="artist-list">
                     <li>50 Cent</li>
                     <li>Ryley Walker</li>
@@ -715,313 +979,7 @@ wght@500&display=swap" rel="stylesheet">
                     <li>Tyler, the Creator</li>
                     <li>vastgoedmagnaat</li>
                     <li>Will and the People</li>
-                    <li>Zach Condon (Beirut)</li> 
-                </ul>
-            </div>
-        </section>
-
-        <!-- SERVICES -->
-        <section id="services" class="page">
-            <h2>Services &amp; Rates</h2>
-            <p class="section-intro">Our team is diverse and specialised, and works across many genres. We look for the
-                right fit with every artist, because the most important thing is that you feel at ease with the space
-                and the people around you. <a href="#about">Meet our team.</a></p>
-
-            <div class="service" id="service-approach">
-                <h3>How we approach producing music</h3>
-                <p>We work closely with you without pushing our own ideas. It's your music: our job is to give you a
-                    space where it can grow. No egos, no fixed ideas.</p>
-            </div>
-
-            <div class="service" id="service-recording">
-                <img src="fotos/services-recording.jpg" alt="A band recording live together in Studio A"
-                    class="service-img">
-                <h3>Recording</h3>
-                <p>We're all about capturing the feel and the performance of the moment, just like at a live show. The
-                    studio is set up for recording bands live, with great acoustics for drums and a large isolation
-                    booth for guitar amps. Our analog gear is chosen for a full, rich sound. You can fix a note in
-                    editing, but not a performance.</p>
-            </div>
-
-            <div class="service" id="service-production">
-                <h3>Production</h3>
-                <p>Want help building a song from the ground up, or some fresh ideas for the arrangement? We have a
-                    network of musicians to call on, and our own team are working musicians too.</p>
-            </div>
-
-            <div class="service" id="service-preproduction">
-                <h3>Pre-production</h3>
-                <p>An affordable space to write, rehearse and experiment with all our instruments, for less than a night
-                    out. With our Hearback system everyone gets their own mixer and headphones, and you can record into
-                    your own DAW and take the tracks home to edit. See the rates below.</p>
-            </div>
-
-            <div class="service" id="service-voice">
-                <img src="fotos/services-vocal-booth.jpg" alt="The isolated vocal booth with a microphone set up"
-                    class="service-img">
-                <h3>Voice-over &amp; podcasts</h3>
-                <p>A soundproofed room with great mics and acoustics, plus an isolated vocal booth. Sessions can be run
-                    by one of our engineers, by someone you bring, or by yourself. Working remotely? We connect through
-                    Zoom, Source-Connect or Audiomovers ListenTo.</p>
-            </div>
-
-            <div class="service" id="service-karaoke">
-                <h3>Karaoke recording with a party</h3>
-                <p>Record a karaoke song together with your group: perfect for bachelor parties, birthdays or family
-                    gatherings. Sing the original lyrics or write your own version. You take the finished track home the
-                    same day.</p>
-                <p>Plan one extra hour after the session for editing and mixing. You'll find the karaoke prices in the
-                    rates below.</p>
-            </div>
-
-            <!-- RATES -->
-            <div class="rates" id="rates">
-                <h3>Rates</h3>
-                <p class="section-intro">We have three rates, depending on where you are in your career: unsigned
-                    artists, independent labels, and major labels or companies. All instruments are included.</p>
-                <p class="price-note">All prices exclude 21% VAT.</p>
-
-                <!-- MAIN RATES -->
-                <div class="rates-block" id="rates-main">
-                    <h4>Studio rates</h4>
-                    <table class="rates-table">
-                        <caption>Hourly rate, with the day rate (8 hours) in brackets</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Booking</th>
-                                <th scope="col">Unsigned artists</th>
-                                <th scope="col">Independent labels</th>
-                                <th scope="col">Major labels / companies</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">Recording with engineer</th>
-                                <td>€65 (€450)</td>
-                                <td>€85 (€515)</td>
-                                <td>€130</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Studio A, no engineer<br><span class="rate-note">pre-production,
-                                        rehearse &amp; record</span></th>
-                                <td>€40 (€280)<br><span class="rate-note">min. 2 hours</span></td>
-                                <td>€55 (€375)</td>
-                                <td>€80</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Studio B, no engineer</th>
-                                <td>€30 (€210)<br><span class="rate-note">min. 2 hours</span></td>
-                                <td>€40 (€280)</td>
-                                <td>€60</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Full studio (A + B), no engineer</th>
-                                <td>€50 (€350)</td>
-                                <td>€70 (€465)</td>
-                                <td>€100</td>
-                            </tr>
-                        </tbody>
-                    </table>
-
-                    <ul class="rates-extras">
-                        <li>Add an engineer to a studio-only booking (unsigned artists): +€40</li>
-                        <li>Mixing (unsigned artists): €50 per hour, or an estimate per project</li>
-                    </ul>
-                </div>
-
-                <!-- GOOD TO KNOW -->
-                <div class="rates-block" id="rates-notes">
-                    <h4>Good to know</h4>
-                    <ul class="rates-notes">
-                        <li>Day rates run from 09:00 to 18:00. A day is 8 working hours.</li>
-                        <li><strong>Students and unsigned solo artists:</strong> 20% off recording with an engineer,
-                            Monday to Friday, 09:00–19:00, for bookings of 4 hours or more.</li>
-                        <li>Weekends: +20% (not for students and unsigned solo artists).</li>
-                        <li>Nights from 21:00: +40%.</li>
-                        <li>By booking, you agree to our <a href="fotos/general-terms.pdf">general terms and
-                                conditions</a>.</li>
-                    </ul>
-                </div>
-
-                <!-- OTHER SERVICES -->
-                <div class="rates-block" id="rates-other">
-                    <h4>Other services</h4>
-                    <ul class="price-list">
-                        <li><span class="price-item">Voice-over with engineer (Studio A)</span> <span class="price">€110
-                                per hour</span></li>
-                        <li><span class="price-item">Podcasts (Studio A)</span> <span class="price">€125 per hour</span>
-                        </li>
-                        <li><span class="price-item">Writing camps (full studio, with engineer and gear)</span> <span
-                                class="price">€150 per hour · €1,050 per day · €1,500 for 12 hours round the
-                                clock</span></li>
-                        <li><span class="price-item">Film location, arts &amp; education</span> <span class="price">€70
-                                per hour</span></li>
-                        <li><span class="price-item">Film location, commercial &amp; entertainment</span> <span
-                                class="price">€100 per hour</span></li>
-                    </ul>
-
-                    <h5>Karaoke recording <span class="rate-note">minimum 2 hours</span></h5>
-                    <ul class="price-list">
-                        <li><span class="price-item">Individuals</span> <span class="price">€40 per hour + €6 per person
-                                per hour + €40 final mix</span></li>
-                        <li><span class="price-item">Companies</span> <span class="price">€50 per hour + €10 per person
-                                per hour + €85 final mix</span></li>
-                    </ul>
-
-                    <p>Gift vouchers are available too: just ask us.</p>
-                </div>
-
-                <!-- BOOKING -->
-                <div class="rates-block" id="rates-booking">
-                    <h4>Book a session</h4>
-                    <p>Get in touch by WhatsApp, phone or email. We speak English, Dutch and Arabic.</p>
-                    <a href="#" class="btn-booking">Get in touch!</a>
-                </div>
-
-            </div>
-        </section>
-
-        <!-- ABOUT (history + team + location) -->
-        <section id="about" class="page">
-            <h2>About</h2>
-
-            <!-- HISTORY -->
-            <div class="about-block" id="about-history">
-                <h3>Our history</h3>
-                <p>The studio lives in the Eastern Docklands, once the shipping area of the Royal Dutch Lloyd. Our
-                    building was the Ontsmettingsgebouw, a quarantine building for migrants and goods. The live room
-                    used to be the coal-heating area, and Studio A was the laundry.</p>
-
-                <ol class="timeline">
-                    <li>
-                        <span class="timeline-year">Squat era</span>
-                        <p>When the shipyards were abandoned and the buildings fell apart, Amsterdam squatters moved in.
-                            Punk rockers built a basement studio out of Salvation Army materials.</p>
-                    </li>
-                    <li>
-                        <span class="timeline-year">1985</span>
-                        <p>The studio starts as Studio Zwembad ("Swimming Pool"), named after its water problems, in the
-                            heart of the punk scene around Raggende Manne. Once the water was fixed, it became IJland
-                            Studio, and its strong drum sound turned it into a professional studio.</p>
-                    </li>
-                    <li>
-                        <span class="timeline-year">2005</span>
-                        <p>Remko Schouten, Pavement's live engineer for almost twenty years, settles at IJland. Credits
-                            include Stephen Malkmus's <cite>Wig Out at Jagbags</cite>.</p>
-                    </li>
-                    <li>
-                        <span class="timeline-year">2018</span>
-                        <p>Tim Visser starts recording here. He builds an isolation booth in the live room and a vocal
-                            booth in Studio A, and adds a wooden floor, extra windows and see-through doors between four
-                            spaces.</p>
-                    </li>
-                    <li>
-                        <span class="timeline-year">2024</span>
-                        <p>Tim takes over the studio, encouraging hybrid and DIY production between home and studio.</p>
-                    </li>
-                </ol>
-            </div>
-
-            <!-- TEAM -->
-            <div class="about-block" id="team">
-                <h3>Our team</h3>
-                <p class="tagline">We try not to take ourselves too seriously, but our work as much as possible.</p>
-                <p class="section-intro">Our goal is to connect you with someone in our network who really gets your
-                    music,
-                    here in Amsterdam or remotely.</p>
-
-                <div class="team-grid">
-
-                    <article class="team-member" id="team-tim">
-                        <img src="fotos/team-tim.jpg" alt="Portrait of Tim Visser" class="team-photo">
-                        <h4>Tim Visser</h4>
-                        <p class="team-role">Owner · all-round recording &amp; mixing engineer · producer</p>
-                        <p>Tim owns IJland Studio and works with artists in a DIY punk spirit. He plays guitar, bass,
-                            drums
-                            and percussion, is learning piano, sings and writes songs, and has a special love for
-                            recording
-                            vocals.</p>
-                        <p class="team-projects"><strong>Now working on:</strong> projects with Mitch Rowland, Arc de
-                            Soleil
-                            and vastgoedmagnaat, and mixing a techno album with Rosati.</p>
-                        <p class="team-projects"><strong>Own music:</strong> Tim Visser, De lange visser</p>
-                    </article>
-
-                    <article class="team-member" id="team-ahmad">
-                        <img src="fotos/team-ahmad.jpg" alt="Portrait of Ahmad Mansour" class="team-photo">
-                        <h4>Ahmad Mansour</h4>
-                        <p class="team-role">Recording &amp; mixing engineer · FOH</p>
-                        <p>Ahmad loves hardcore punk, loud music and Middle Eastern music. He's a formally trained
-                            engineer
-                            and has led the studio's sound since Tim took over in 2025. He also plays the oud.</p>
-                        <p class="team-projects"><strong>Now working on:</strong> CLITTEBAND and Fed Up</p>
-                        <p class="team-projects"><strong>Own music:</strong> bass in Snake Eater</p>
-                    </article>
-
-                    <article class="team-member" id="team-yianni">
-                        <img src="fotos/team-yianni.jpg" alt="Portrait of Yianni Adams" class="team-photo">
-                        <h4>Yianni Adams <span class="team-location">Sydney · remote</span></h4>
-                        <p class="team-role">Guitarist · producer · multi-instrumentalist</p>
-                        <p>Yianni works in R&amp;B, neo soul, funk, avant-garde and jazz, as a session musician,
-                            recording
-                            engineer and producer. He holds a Bachelor of Music from the Australian Institute of Music
-                            and
-                            is known for blending warm analog tones with modern production.</p>
-                        <p class="team-projects"><strong>Own music:</strong> guitar in Kyoshi</p>
-                    </article>
-
-                    <article class="team-member" id="team-thomas">
-                        <img src="fotos/team-thomas.jpg" alt="Portrait of Thomas Olivier" class="team-photo">
-                        <h4>Thomas Olivier</h4>
-                        <p class="team-role">Folk specialist · bluegrass, Americana, chamber pop</p>
-                        <p>A former punk rocker in Human Alert, Thomas now plays banjo, mandolin, guitar and double
-                            bass. He
-                            has worked with Levon Helm and Lisa O'Neill.</p>
-                        <p class="team-projects"><strong>Recent work:</strong> albums for Emma Wijdeveld and Timo de
-                            Jong
-                        </p>
-                        <p class="team-projects"><strong>Own music:</strong> Hackensaw Boys, Leadbeaters</p>
-                    </article>
-
-                </div>
-
-            </div>
-
-            <!-- LOCATION -->
-            <div class="about-block" id="about-location">
-                <img src="fotos/about-building.jpg"
-                    alt="The historic building of IJland Studio in the Eastern Docklands" class="about-img">
-                <h3>Where we are</h3>
-                <p>IJland Studio is in the city centre, a short walk from the IJ. The Brazilië shopping centre is right
-                    across the street, bar and diner Fosco (with a terrace) is directly above the studio, and the Hoxton
-                    Lloyd Hotel is in the building next door. You can make music here 24/7, and there's a kitchen and
-                    lounge to cook and eat together.</p>
-            </div>
-
-            <!-- DIRECTIONS -->
-            <div class="about-block" id="about-directions">
-                <h3>How to get here</h3>
-
-                <h4>By public transport</h4>
-                <ul>
-                    <li>Tram 26 from Amsterdam Central Station: about 6 minutes to Rietlandpark, then a one-minute walk.
-                    </li>
-                    <li>Tram 7 from Leidseplein: about 15 minutes to Rietlandpark.</li>
-                </ul>
-
-                <h4>By car</h4>
-                <p>Take exit S114 off the A10 ring road and follow the signs for Centrum. After the Piet Hein tunnel,
-                    turn right at the traffic lights, then right again onto Oostelijke Handelskade. The studio is about
-                    300 m down on the right: opposite the Jumbo, next to the Lloyd Hotel, in the same building as
-                    Café-bar Fosco. Look for the Peroni sign on the corner. Cars and taxis can stop in front to load and
-                    unload gear.</p>
-
-                <h4>Parking</h4>
-                <ul>
-                    <li><strong>Underground garage under Brazilië:</strong> first 1.5 hours free, then €3 per hour.
-                        Closes at 22:00.</li>
-                    <li><strong>Staying longer than a day?</strong> P+R Zeeburg, a five-minute drive away, costs €6 per
-                        day. From there, tram 26 takes you one stop to Rietlandpark.</li>
+                    <li>Zach Condon (Beirut)</li>
                 </ul>
             </div>
         </section>
@@ -1043,6 +1001,11 @@ wght@500&display=swap" rel="stylesheet">
         <p class="copyright">© 2026 IJland Studio</p>
     </footer>
 
+    <!-- ===== FLOATING BOOK BUTTON ===== -->
+    <a href="https://wa.me/31XXXXXXXXX" class="book-button" target="_blank" rel="noopener">Get in touch</a>
+
+    <!-- ===== BACK TO TOP ===== -->
+<a href="#" class="to-top" aria-label="Back to top">↑</a>
 </body>
 
 </html>
