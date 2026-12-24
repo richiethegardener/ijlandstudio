@@ -5,11 +5,21 @@
 :root {
     --space-side: clamp(20px, 4vw, 56px);
     --space-section: clamp(40px, 5vw, 72px);
+   --space-breathe: clamp(150px, 22vw, 330px);
 }
 
 html {
     scroll-padding-top: 100px;
 }
+
+.page {
+    display: none;
+}
+
+.page.active {
+    display: block;
+}
+
 
 body {
     margin: 0;
@@ -55,14 +65,12 @@ a:focus-visible {
 }
 
 #home > *,
-#studios > * {
+#studios > *,
+#team > * {
     position: relative;
     z-index: 1;
 }
 
-.section-intro {
-    max-width: 52ch;
-}
 
 
 /*==============================
@@ -94,7 +102,7 @@ a:focus-visible {
     justify-content: flex-end;
     background-image: linear-gradient(to bottom,
             rgba(0, 0, 0, 0) 35%,
-            rgba(0, 0, 0, 0.9) 100%), url("fotos/hero.png");
+            rgba(0, 0, 0, 0.9) 100%), url("fotos/hero-big.png");
     background-position: center;
     background-size: cover;
     height: 400px;
@@ -144,7 +152,7 @@ a:focus-visible {
     margin: 0;
     padding: 20px var(--space-side);
     display: grid;
-    grid-template-columns: repeat(5, minmax(0, 1fr));
+    grid-template-columns: repeat(6, minmax(0, 1fr));
     gap: 12px;
 }
 
@@ -207,6 +215,9 @@ a:focus-visible {
     html {
         scroll-padding-top: 85px;
     }
+    .why::before {
+    width: 65%;
+}
 }
 
 /*==============================
@@ -218,6 +229,28 @@ main section {
     scroll-margin-top: calc(var(--space-section) * -1 + 10px);
 }
 
+.section-intro {
+    font-size: 18px;
+line-height: 1.6;
+color: #C9CBCE;
+max-width: 52ch;
+margin: 0 0 24px;
+}
+
+.block {
+    margin: 0 0 48px;
+}
+
+.block:last-child { 
+    margin-bottom: 0;
+}
+
+.studio, .service {
+    background-color: rgba(18, 19, 20, 0.85);
+border: 1px solid #2E3033;
+border-radius: 10px;
+padding: 24px;
+}
 
 /*==============================
   SECTION: HOME
@@ -228,23 +261,27 @@ main section {
      background-color: #000000;
 }
 
-#home::before {
+
+#home .why {
+    margin-top: var(--space-breathe);
+}
+
+.why::before {
     content: "";
     position: absolute;
     right: 0;
-    top: 50%;
-transform: translateY(-50%);
-    width: 45%;
+    bottom: calc(100% + var(--space-breathe) / 2);
+    transform: translateY(50%);
+    width: min(40%, 420px);
     aspect-ratio: 2 / 3;
     background-image: url("fotos/mic.jpeg");
     background-size: cover;
     background-position: center;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-    opacity: 0.6;
-    z-index: 0;
+    mask-image: radial-gradient(ellipse at center, black 25%, transparent 70%);
+    opacity: 0.9;
+    z-index: -1;
     pointer-events: none;
 }
-
 
 .intro2 p,
 .why li {
@@ -295,6 +332,7 @@ transform: translateY(-50%);
 
 #studios {
     position: relative;
+     background-color: #000000;
 }
 
 #studios p,
@@ -302,21 +340,31 @@ transform: translateY(-50%);
     max-width: 52ch;
 }
 
-#studios::before {
+#studio-b {
+    position: relative;
+}
+
+#studio-b::before {
     content: "";
     position: absolute;
-    top: 42%;
-transform: translateY(-58%);
     right: 0;
-    width: 55%;
+    bottom: calc(100% + var(--space-breathe) / 2);
+    transform: translateY(50%);
+    width: min(90%, 700px);
     aspect-ratio: 3 / 2;
     background-image: url("fotos/console.jpeg");
     background-size: cover;
     background-position: center;
-    mask-image: radial-gradient(ellipse at 70% 30%, black 25%, transparent 70%);
-    opacity: 0.7;
-    z-index: 0;
+    mask-image: radial-gradient(ellipse at center, black 25%, transparent 70%);
+   filter: brightness(1.3);
+    z-index: -1;
+    width: min(60%, 640px);
     pointer-events: none;
+}
+
+.studios-grid {
+    display: grid;
+    gap: var(--space-breathe);
 }
 
 .gear-grid {
@@ -406,6 +454,119 @@ transform: translateY(-58%);
 
 
 
+/*==============================
+  SECTION: SERVICES
+==============================*/
+
+#services {
+    position: relative;
+     background-color: #000000;
+}
+
+#services::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 40%;
+transform: translateY(-60%);
+    width: 45%;
+    aspect-ratio: 2 / 3;
+    background-image: url("fotos/piano.jpeg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    opacity: 0.6;
+    z-index: 0;
+    pointer-events: none;
+}
+
+/*==============================
+  SECTION: TEAM
+==============================*/
+
+#team {
+    position: relative;
+     background-color: #000000;
+}
+
+#team::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 40%;
+transform: translateY(-60%);
+    width: 45%;
+    aspect-ratio: 2 / 3;
+    background-image: url("fotos/piano.jpeg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    opacity: 0.6;
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+
+
+
+
+
+
+/*==============================
+  SECTION: RATES
+==============================*/
+
+#rates {
+    position: relative;
+     background-color: #000000;
+}
+
+#rates::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 50%;
+transform: translateY(-50%);
+    width: 45%;
+    aspect-ratio: 2 / 3;
+    background-image: url("fotos/eguitar.jpg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    opacity: 0.6;
+    z-index: 0;
+    pointer-events: none;
+}
+
+
+
+
+/*==============================
+  SECTION: REFERENCES
+==============================*/
+
+#references {
+    position: relative;
+     background-color: #000000;
+}
+
+#references::before {
+    content: "";
+    position: absolute;
+    right: 0;
+    top: 85%;
+transform: translateY(-15%);
+    width: 45%;
+    aspect-ratio: 2 / 3;
+    background-image: url("fotos/drums.jpeg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
+    opacity: 0.6;
+    z-index: 0;
+    pointer-events: none;
+}
 
 
 
@@ -433,10 +594,146 @@ transform: translateY(-58%);
 
 
 
+/*==============================
+  FOOTER
+==============================*/
+
+.site-footer {
+    position: relative;
+    overflow: hidden;
+    min-height: 250px;
+    padding: var(--space-section) var(--space-side);
+    background-image: linear-gradient(to bottom, #000000 0%, rgba(0, 0, 0, 0) 160px);
+    color: #9A9C9F;
+    font-size: 15px;
+}
+
+/* the instrument, bottom right */
+.site-footer::after {
+    content: "";
+    position: absolute;
+    right: 8%;
+    bottom: 20%;
+    width: min(45%, 520px);
+    aspect-ratio: 3 / 2;
+    background-image: url("fotos/drums.jpeg");
+    background-size: cover;
+    background-position: center;
+    mask-image: radial-gradient(ellipse at 70% 70%, black 50%, transparent 70%);
+    opacity: 0.9;
+    pointer-events: none;
+}
+
+/* keep the text on top of the photo */
+.site-footer > * {
+    position: relative;
+    z-index: 1;
+}
+
+.site-footer address {
+    font-style: normal;
+    line-height: 1.6;
+    color: #E8E6E1;
+}
+
+.footer-links {
+    list-style: none;
+    padding: 0;
+    margin: 24px 0;
+    display: flex;
+    gap: 24px;
+}
+
+.copyright,
+.credit {
+    margin: 4px 0 0;
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+}
 
 
 
+/*==============================
+  CONTACT POP-UP
+==============================*/
 
+.contact-dialog {
+    width: min(90%, 480px);
+    padding: 28px;
+    border: 1px solid #3A3C40;
+    border-radius: 10px;
+    background-color: #121314;
+    color: #E8E6E1;
+}
+
+.contact-dialog::backdrop {
+    background-color: rgba(0, 0, 0, 0.7);
+    backdrop-filter: blur(4px);
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.contact-form h3 {
+    margin: 0 0 12px;
+}
+
+.contact-form label {
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: #9A9C9F;
+}
+
+.contact-form input,
+.contact-form textarea {
+    padding: 10px 12px;
+    border: 1px solid #3A3C40;
+    border-radius: 6px;
+    background-color: #000000;
+    color: #E8E6E1;
+    font: inherit;
+}
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+    outline: 2px solid #F5C542;
+    outline-offset: 1px;
+}
+
+.contact-actions {
+    display: flex;
+    justify-content: flex-end;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.contact-actions button {
+    padding: 10px 20px;
+    border: 1px solid #F5C542;
+    border-radius: 6px;
+    font-family: "Barlow Condensed", sans-serif;
+    font-weight: 600;
+    font-size: 18px;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+    cursor: pointer;
+}
+
+.contact-cancel {
+    background-color: transparent;
+    color: #F5C542;
+}
+
+.contact-send {
+    background-color: #F5C542;
+    color: #121314;
+}
 
 
 
@@ -477,3 +774,6 @@ html {
 @media (prefers-reduced-motion: reduce) {
     html { scroll-behavior: auto; }
 }
+
+
+

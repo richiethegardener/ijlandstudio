@@ -9,6 +9,7 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="ijland.css">
+    <script src="ijland.js" defer></script>
 </head>
 
 <body>
@@ -31,6 +32,7 @@
     <!-- ===== CONSOLE NAV: always visible ===== -->
     <nav id="main-nav" class="main-nav">
         <ul>
+            <li><a href="#home">Home</a></li>
             <li><a href="#studios">Studios</a></li>
             <li><a href="#services">Services</a></li>
             <li><a href="#team">Team</a></li>
@@ -43,16 +45,16 @@
     <main>
 
         <!-- ==================== HOME ==================== -->
-        <section id="home" class="page">
-
-            <div class="block intro2">
+       <section id="home" class="page active">
+<h2>Home</h2>
+            <div class="section-intro">
                 <p>A relaxed and funky looking place filled with great instruments, vintage analog gear and loads of stories to spark your creativity. Whether you want to collaborate with someone from our team or work by yourself, we're here to support you in whatever works best for you.</p>
                 <p>Add to that great acoustics, a special rate for unsigned artists and a bar/restaurant attached, IJland Studio carries the vibe of a recording studio from the good old days where you can experiment, be free, have fun and seriously create.</p>
                 <p>We hope you like it as much as we do.</p>
             </div>
 
             <div class="block why">
-                <h2>Why IJland Studio?</h2>
+                <h3>Why IJland Studio?</h3>
                 <ul>
                     <li>Relaxed and attractive atmosphere in a century old historical building. The joy of creating music together and capturing the energy of the performance has been key to our way of working for over 40 years.</li>
                     <li>Honest and open communication. If we don't think we can achieve what you're looking for we won't pursue it. If we do, we'll do everything we can, closely with you.</li>
@@ -572,23 +574,26 @@
 
                 <div class="team-grid">
 
-                    <article class="team-member" id="team-tim">
-                        <img src="fotos/team-tim.jpg" alt="Portrait of Tim Visser" class="team-photo">
+                    <article class="team-member" id="tim">
+                        <img src="fotos/tim.png" alt="Portrait of Tim Visser" class="team-photo">
                         <h4>Tim Visser</h4>
-                        <p class="team-role">Owner · all-round recording &amp; mixing engineer · producer</p>
-                        <p>Tim owns IJland Studio and works with artists in a DIY punk spirit. He plays guitar, bass,
-                            drums
-                            and percussion, is learning piano, sings and writes songs, and has a special love for
-                            recording
-                            vocals.</p>
+                        <p class="team-role">All-round recording &amp; mixing engineer · producer</p>
+                        <p>As the blessed owner of IJland Studio he's dedicated to embracing the DIY punk rock attitude
+                             of its founders into the workflow of todays artists, 
+                            who often know a thing or two about music production themselves.</p> 
+                            <p>Committed to enable a full sense of ownership by the artist with every project whilst guiding them to new highs 
+                            -both artistically as well as sonically-, is the basis of every collaboration. Never imposing, 
+                            always communicating and very empathic, in a light, loving and not all too serious but always emotional atmosphere
+                             is how he carries people and their projects forward.</p>
+                              <p>Always goes the extra mile and never stops improving 
+                             sound with Ahmad when nobody's watching.</p>
                         <p class="team-projects"><strong>Now working on:</strong> projects with Mitch Rowland, Arc de
-                            Soleil
-                            and vastgoedmagnaat, and mixing a techno album with Rosati.</p>
+                            Soleil and vastgoedmagnaat, and mixing a techno album with Rosati.</p>
                         <p class="team-projects"><strong>Own music:</strong> Tim Visser, De lange visser</p>
                     </article>
 
-                    <article class="team-member" id="team-ahmad">
-                        <img src="fotos/team-ahmad.jpg" alt="Portrait of Ahmad Mansour" class="team-photo">
+                    <article class="team-member" id="ahmad">
+                        <img src="fotos/ahmad.png" alt="Portrait of Ahmad Mansour" class="team-photo">
                         <h4>Ahmad Mansour</h4>
                         <p class="team-role">Recording &amp; mixing engineer · FOH</p>
                         <p>Ahmad loves hardcore punk, loud music and Middle Eastern music. He's a formally trained
@@ -598,8 +603,8 @@
                         <p class="team-projects"><strong>Own music:</strong> bass in Snake Eater</p>
                     </article>
 
-                    <article class="team-member" id="team-yianni">
-                        <img src="fotos/team-yianni.jpg" alt="Portrait of Yianni Adams" class="team-photo">
+                    <article class="team-member" id="yianni">
+                        <img src="fotos/yianni.png" alt="Portrait of Yianni Adams" class="team-photo">
                         <h4>Yianni Adams <span class="team-location">Sydney · remote</span></h4>
                         <p class="team-role">Guitarist · producer · multi-instrumentalist</p>
                         <p>Yianni works in R&amp;B, neo soul, funk, avant-garde and jazz, as a session musician,
@@ -610,8 +615,8 @@
                         <p class="team-projects"><strong>Own music:</strong> guitar in Kyoshi</p>
                     </article>
 
-                    <article class="team-member" id="team-thomas">
-                        <img src="fotos/team-thomas.jpg" alt="Portrait of Thomas Olivier" class="team-photo">
+                    <article class="team-member" id="thomas">
+                        <img src="fotos/thomas.png" alt="Portrait of Thomas Olivier" class="team-photo">
                         <h4>Thomas Olivier</h4>
                         <p class="team-role">Folk specialist · bluegrass, Americana, chamber pop</p>
                         <p>A former punk rocker in Human Alert, Thomas now plays banjo, mandolin, guitar and double
@@ -629,7 +634,7 @@
             <h2 id="history">Our history</h2>
 
             <div class="block about-block" id="about-history">
-                <img src="fotos/hero.png" alt="The historic building of IJland Studio in the Eastern Docklands" class="photo">
+                <img src="fotos/hero.jpeg" alt="The historic building of IJland Studio in the Eastern Docklands" class="photo">
                 <p>The studio lives in the Eastern Docklands, once the shipping area of the Royal Dutch Lloyd. Our building was the Ontsmettingsgebouw, a quarantine building for migrants and goods. The live room used to be the coal-heating area, and Studio A was the laundry.</p>
 
                 <ol class="timeline">
@@ -665,7 +670,7 @@
             <!-- LOCATION -->
             <h2 id="location">Where we are</h2>
 
-            <div class="about-block" id="about-location">
+            <div class="block about-block" id="about-location">
                 <p>IJland Studio is in the city centre, a short walk from the IJ. The Brazilië shopping centre is right across the street, bar and diner Fosco (with a terrace) is directly above the studio, and the Hoxton Lloyd Hotel is in the building next door. You can make music here 24/7, and there's a kitchen and lounge to cook and eat together.</p>
             </div>
 
@@ -995,17 +1000,39 @@
             The Netherlands
         </address>
         <ul class="footer-links">
-            <li><a href="mailto:EMAIL-HERE">Email us</a></li>
+            <li><a href="mailto:EMAIL-HERE" class="contact-link" data-email="EMAIL-HERE" data-name="IJland Studio">Email us</a></li>
             <li><a href="https://www.instagram.com/ijlandstudio">Instagram</a></li>
         </ul>
         <p class="copyright">© 2026 IJland Studio</p>
-    </footer>
+        <p class="credit">Designed and built by <a href="mailto:YOUR-EMAIL" class="contact-link" data-email="YOUR-EMAIL" data-name="R. Moudden">R. Moudden</a></p>
+    
 
     <!-- ===== FLOATING BOOK BUTTON ===== -->
     <a href="https://wa.me/31XXXXXXXXX" class="book-button" target="_blank" rel="noopener">Get in touch</a>
 
     <!-- ===== BACK TO TOP ===== -->
 <a href="#" class="to-top" aria-label="Back to top">↑</a>
+</footer>
+
+<!-- ===== CONTACT POP-UP ===== -->
+<dialog class="contact-dialog" id="contact-dialog">
+    <form class="contact-form" id="contact-form">
+        <h3>Message to <span id="contact-to"></span></h3>
+
+        <label for="contact-subject">Subject</label>
+        <input type="text" id="contact-subject" name="subject" required>
+
+        <label for="contact-message">Message</label>
+        <textarea id="contact-message" name="message" rows="6" required></textarea>
+
+        <div class="contact-actions">
+            <button type="button" class="contact-cancel">Cancel</button>
+            <button type="submit" class="contact-send">Send</button>
+        </div>
+    </form>
+</dialog>
+
+
 </body>
 
 </html>
