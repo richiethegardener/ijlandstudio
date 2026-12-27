@@ -1,112 +1,189 @@
-// Show one page, hide the others, and light up its nav button
-function showPage(page) {
-    document.querySelectorAll(".page").forEach(function (p) {
-        p.classList.remove("active");
-    });
+/*==============================
+  1. SHOW ONE PAGE AT A TIME
+==============================*/
+
+const pages = document.querySelectorAll(".page");
+const navLinks = document.querySelectorAll(".main-nav a");
+
+function showPage(id) {
+    const page = document.getElementById(id);
+    if (!page) return;
+
+    // hide every page, then show the one we want
+    pages.forEach((p) => p.classList.remove("active"));
     page.classList.add("active");
 
-    document.querySelectorAll(".main-nav a").forEach(function (link) {
-        link.classList.toggle("active", link.getAttribute("href") === "#" + page.id);
+    // light up the matching nav button
+    navLinks.forEach((link) => {
+        link.classList.toggle("active", link.getAttribute("href") === "#" + id);
     });
+
+    // tells the CSS which page is open (used for the footer photo)
+    document.body.dataset.page = id;
 }
 
-// When any #link is clicked
-document.addEventListener("click", function (event) {
+
+/*==============================
+  2. CLICKS ON ANY # LINK
+==============================*/
+
+document.addEventListener("click", (event) => {
     const link = event.target.closest('a[href^="#"]');
     if (!link) return;
 
-    const id = link.getAttribute("href").slice(1);
-    if (!id) return; // the "back to top" button: let the browser handle it
+    const href = link.getAttribute("href");
 
-    const target = document.getElementById(id);
+    // back-to-top button: just scroll up
+    if (href === "#") {
+        event.preventDefault();
+        window.scrollTo({ top: 0 });
+        return;
+    }
+
+    const target = document.querySelector(href);
     if (!target) return;
 
+    // which page holds the target? (#gear lives inside #studios)
     const page = target.closest(".page");
     if (!page) return;
 
     event.preventDefault();
-    showPage(page);
+    showPage(page.id);
 
-    if (target.tagName === "DETAILS") {
-        target.open = true; // opens the equipment list when you jump to #gear
+    // the equipment list is a <details>: open it when someone links to it
+    if (target.id === "gear") {
+        target.open = true;
     }
 
-    target.scrollIntoView();
-    history.pushState(null, "", "#" + id);
+    // a nav click goes to the top of the page, other links go to their spot
+    if (target === page) {
+        window.scrollTo({ top: 0 });
+    } else {
+        target.scrollIntoView();
+    }
+
+    // update the address bar, so back/forward and shared links work
+    history.pushState(null, "", href);
 });
 
-// Open the right page on load, and when using the Back button
+
+/*==============================
+  3. OPEN THE RIGHT PAGE FROM THE ADDRESS
+  (shared links like .../#rates, and the back button)
+==============================*/
+
 function showFromAddress() {
-    const id = location.hash.slice(1);
-    const target = id ? document.getElementById(id) : null;
-    const page = target ? target.closest(".page") : document.getElementById("home");
-    showPage(page || document.getElementById("home"));
+    const hash = window.location.hash;
+    const target = hash ? document.querySelector(hash) : null;
+    const page = target ? target.closest(".page") : null;
+
+    if (!page) {
+        showPage("home");
+        return;
+    }
+
+    showPage(page.id);
+
+    if (target.id === "gear") {
+        target.open = true;
+    }
+
+    if (target !== page) {
+        target.scrollIntoView();
+    }
 }
 
-showFromAddress();
 window.addEventListener("popstate", showFromAddress);
+showFromAddress();
 
 
+/*==============================
+  4. GEAR: "SHOW MORE" ON LONG CATEGORIES
+==============================*/
+
+const gear = document.getElementById("gear");
+
+// taller than this (in px) = gets a button. About one phone screen.
+const GEAR_LIMIT = 640;
+
+function setupGearCategories() {
+    const categories = gear.querySelectorAll(".gear-category");
+
+    categories.forEach((category) => {
+        // already done, or not visible yet (can't measure it): skip
+        if (category.dataset.ready || category.offsetParent === null) return;
+        category.dataset.ready = "yes";
+
+        if (category.scrollHeight <= GEAR_LIMIT) return;
+
+        category.classList.add("is-collapsible", "is-collapsed");
+
+        const button = document.createElement("button");
+        button.type = "button";
+        button.className = "gear-toggle";
+        button.textContent = "Show more";
+        button.setAttribute("aria-expanded", "false");
+        category.append(button);
+
+        button.addEventListener("click", () => {
+            // toggle returns true when the class is now ON
+            const collapsed = category.classList.toggle("is-collapsed");
+            button.textContent = collapsed ? "Show more" : "Show less";
+            button.setAttribute("aria-expanded", String(!collapsed));
+
+            // closing a long list: bring its title back into view
+            if (collapsed) {
+                category.scrollIntoView({ block: "start" });
+            }
+        });
+    });
+}
+
+if (gear) {
+    // runs every time the list opens or closes
+    gear.addEventListener("toggle", () => {
+        if (gear.open) setupGearCategories();
+    });
+}
 
 
+/*==============================
+  5. CONTACT POP-UP
+  name link -> form -> opens the email app, already filled in
+==============================*/
 
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-// ===== CONTACT POP-UP =====
 const dialog = document.getElementById("contact-dialog");
 const form = document.getElementById("contact-form");
-const toLabel = document.getElementById("contact-to");
-let recipient = "";
+const contactTo = document.getElementById("contact-to");
+const cancelButton = dialog.querySelector(".contact-cancel");
 
-// Open the pop-up when a contact link is clicked
-document.querySelectorAll(".contact-link").forEach(function (link) {
-    link.addEventListener("click", function (event) {
+let currentEmail = "";
+
+document.querySelectorAll(".contact-link").forEach((link) => {
+    link.addEventListener("click", (event) => {
         event.preventDefault();
-        recipient = link.dataset.email;
-        toLabel.textContent = link.dataset.name;
+        currentEmail = link.dataset.email;
+        contactTo.textContent = link.dataset.name;
         form.reset();
         dialog.showModal();
     });
 });
 
-// Send: open the mail app with everything filled in
-form.addEventListener("submit", function (event) {
-    event.preventDefault();
-    const subject = encodeURIComponent(form.subject.value);
-    const body = encodeURIComponent(form.message.value);
-    window.location.href = "mailto:" + recipient + "?subject=" + subject + "&body=" + body;
+cancelButton.addEventListener("click", () => {
     dialog.close();
 });
 
-// Cancel button
-document.querySelector(".contact-cancel").addEventListener("click", function () {
+// click on the dark backdrop closes the pop-up
+dialog.addEventListener("click", (event) => {
+    if (event.target === dialog) dialog.close();
+});
+
+form.addEventListener("submit", (event) => {
+    event.preventDefault();
+
+    const subject = encodeURIComponent(form.subject.value);
+    const message = encodeURIComponent(form.message.value);
+
+    window.location.href = `mailto:${currentEmail}?subject=${subject}&body=${message}`;
     dialog.close();
 });
