@@ -7,14 +7,14 @@
     <title>IJland Studio</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@300;400;500;600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="ijland.css">
     <script src="ijland.js" defer></script>
 </head>
 
-<body>
+<body data-page="home">
 
-    <!-- ===== HEADER ===== -->
+    <!-- ===== HEADER: floats on top of the hero photo ===== -->
     <header class="site-header">
         <a href="#home" class="logo">
             <img src="fotos/logo.png" alt="IJland Studio logo">
@@ -29,7 +29,7 @@
         </div>
     </div>
 
-    <!-- ===== CONSOLE NAV: always visible ===== -->
+    <!-- ===== CONSOLE NAV: sits on the bottom of the hero, then sticks to the top ===== -->
     <nav id="main-nav" class="main-nav">
         <ul>
             <li><a href="#home">Home</a></li>
@@ -45,8 +45,8 @@
     <main>
 
         <!-- ==================== HOME ==================== -->
-       <section id="home" class="page active">
-<h2>Home</h2>
+        <section id="home" class="page active">
+            <h2>Home</h2>
             <div class="section-intro">
                 <p>A relaxed and funky looking place filled with great instruments, vintage analog gear and loads of stories to spark your creativity. Whether you want to collaborate with someone from our team or work by yourself, we're here to support you in whatever works best for you.</p>
                 <p>Add to that great acoustics, a special rate for unsigned artists and a bar/restaurant attached, IJland Studio carries the vibe of a recording studio from the good old days where you can experiment, be free, have fun and seriously create.</p>
@@ -60,6 +60,10 @@
                     <li>Honest and open communication. If we don't think we can achieve what you're looking for we won't pursue it. If we do, we'll do everything we can, closely with you.</li>
                     <li>We love what we do, and feel fortunate doing so every day, with every project, treating everyone equally as important. We always go the extra mile. Love for music, people and connection is our main drive.</li>
                     <li>Amazing acoustics, designed by old materials and chance, that gives life to instruments and a true sound to productions. Combined with beautiful analogue gear and dedicated craftsmanship we deliver the real studio deal.</li>
+                </ul>
+
+                <!-- second group of 4 -->
+                <ul>
                     <li>We have a great collection of instruments that are inspiring and enable you to travel light, or with nothing at all. <a href="#gear">Check our equipment.</a></li>
                     <li>Perfect light: want purple lights, red, blue, or everything in between? Performances thrive on good lighting. Our studio is decked out with the Philips Hue system, which enables you to set the mood as you want it.</li>
                     <li>All the facilities you need: restaurant Fosco is located above the studio and serves great food and drinks, even served at the studio itself! Also there's a shopping centre with a supermarket, liquor store etc. across one side of the crossroad and the Hoxton Lloyd Hotel on the other (ask us about discounted stays).</li>
@@ -101,7 +105,7 @@
 
             <div class="studios-grid">
 
-                <article class="block studio" id="studio-a">
+                <article class="block studio card" id="studio-a">
                     <h3>Studio A</h3>
                     <p class="studio-role">Recording, production &amp; mixing · live room</p>
                     <p>A recording, production and mixing room with a large iso booth. Its many windows let the artists and the engineer see each other while they play. Every instrument gets its own clean signal, so you can redo or edit a single part without touching the rest. When you book the full studio, this is the live room.</p>
@@ -120,7 +124,7 @@
                     </ul>
                 </article>
 
-                <article class="block studio" id="studio-b">
+                <article class="block studio card" id="studio-b">
                     <h3>Studio B</h3>
                     <p class="studio-role">Production &amp; mixing · vocal booth · control room</p>
                     <p>A standalone production and mixing room with a vocal booth and top-notch preamps. Perfect for smaller sessions, mixing and producing. When you book the full studio, this is the control room for Studio A.</p>
@@ -145,16 +149,18 @@
 
             </div>
 
-            <!-- FULL EQUIPMENT LIST: opens and closes, no JS needed -->
+            <!-- FULL EQUIPMENT LIST: opens and closes with <details>.
+                 CMS later: these lists can move to a data file Tim edits. -->
             <details class="gear-details" id="gear">
                 <summary>Full equipment list</summary>
                 <p class="section-intro">We focus on vintage gear: Siemens V276 preamps and W295b EQs, the famous drum sound of the room through our Toft ATB console, and a Tascam 80-8 tape machine. All instruments are available for you to use, at all times.</p>
 
-                <!-- the categories sit side by side in columns -->
+                <!-- the categories sit side by side in columns.
+                     Long ones get a "Show more" button from ijland.js -->
                 <div class="gear-grid">
 
                 <!-- RECORDING -->
-                <div class="gear-category" id="gear-recording">
+                <div class="gear-category card" id="gear-recording">
                     <h4>Recording</h4>
 
                     <h5>Studio B <span class="gear-note">control room, live room, production and mixing studio, vocal
@@ -221,7 +227,7 @@
                 </div>
 
                 <!-- MICROPHONES -->
-                <div class="gear-category" id="gear-microphones">
+                <div class="gear-category card" id="gear-microphones">
                     <h4>Microphones</h4>
                     <ul class="gear-list">
                         <li>AKG C414 B-ULS (2x)</li>
@@ -264,7 +270,7 @@
                 </div>
 
                 <!-- DRUMS -->
-                <div class="gear-category" id="gear-drums">
+                <div class="gear-category card" id="gear-drums">
                     <h4>Drums, percussion &amp; beat machines</h4>
                     <dl class="gear-group">
                         <dt>Kit</dt>
@@ -327,7 +333,7 @@
                 </div>
 
                 <!-- KEYS -->
-                <div class="gear-category" id="gear-keys">
+                <div class="gear-category card" id="gear-keys">
                     <h4>Keys</h4>
                     <dl class="gear-group">
                         <dt>Pianos &amp; organs</dt>
@@ -348,7 +354,7 @@
                 </div>
 
                 <!-- AMPS -->
-                <div class="gear-category" id="gear-amps">
+                <div class="gear-category card" id="gear-amps">
                     <h4>Amps</h4>
                     <ul class="gear-list">
                         <li>A-Designs REDDI tube direct box</li>
@@ -365,7 +371,7 @@
                 </div>
 
                 <!-- GUITARS -->
-                <div class="gear-category" id="gear-guitars">
+                <div class="gear-category card" id="gear-guitars">
                     <h4>Guitars</h4>
                     <dl class="gear-group">
                         <dt>Electric</dt>
@@ -405,7 +411,7 @@
                 </div>
 
                 <!-- EFFECTS -->
-                <div class="gear-category" id="gear-effects">
+                <div class="gear-category card" id="gear-effects">
                     <h4>Effects</h4>
                     <dl class="gear-group">
                         <dt>Tape echoes</dt>
@@ -461,7 +467,7 @@
                 </div>
 
                 <!-- OTHER TOYS -->
-                <div class="gear-category" id="gear-toys">
+                <div class="gear-category card" id="gear-toys">
                     <h4>Other toys</h4>
                     <ul class="gear-list">
                         <li>Casio SK-1 sampling keyboard</li>
@@ -476,7 +482,7 @@
                 </div>
 
                 <!-- SOFTWARE -->
-                <div class="gear-category" id="gear-software">
+                <div class="gear-category card" id="gear-software">
                     <h4>DAWs, plugins &amp; virtual instruments</h4>
                     <dl class="gear-group">
                         <dt>DAWs</dt>
@@ -515,9 +521,9 @@
         <section id="services" class="page">
             <h2>Services</h2>
 
-            <div class="block service" id="service-approach">
+            <div class="block service card" id="service-approach">
                 <h3>How we approach producing music</h3>
-                <p class="section-intro">We work closely with you without pushing our own ideas. It's your music: our job is to give you a space where it can grow. No egos, no fixed ideas.</p>
+                <p>We work closely with you without pushing our own ideas. It's your music: our job is to give you a space where it can grow. No egos, no fixed ideas.</p>
             </div>
 
             <!-- GALLERY: swipe left / right -->
@@ -533,27 +539,27 @@
                 </figure>
             </div>
 
-            <div class="block service" id="service-recording">
+            <div class="block service card" id="service-recording">
                 <h3>Recording</h3>
                 <p>We're all about capturing the feel and the performance of the moment, just like at a live show. The studio is set up for recording bands live, with great acoustics for drums and a large isolation booth for guitar amps. Our analog gear is chosen for a full, rich sound. You can fix a note in editing, but not a performance.</p>
             </div>
 
-            <div class="block service" id="service-production">
+            <div class="block service card" id="service-production">
                 <h3>Production</h3>
                 <p>Want help building a song from the ground up, or some fresh ideas for the arrangement? We have a network of musicians to call on, and our own team are working musicians too.</p>
             </div>
 
-            <div class="block service" id="service-preproduction">
+            <div class="block service card" id="service-preproduction">
                 <h3>Pre-production</h3>
                 <p>An affordable space to write, rehearse and experiment with all our instruments, for less than a night out. With our Hearback system everyone gets their own mixer and headphones, and you can record into your own DAW and take the tracks home to edit. See the <a href="#rates">rates</a>.</p>
             </div>
 
-            <div class="block service" id="service-voice">
+            <div class="block service card" id="service-voice">
                 <h3>Voice-over &amp; podcasts</h3>
                 <p>A soundproofed room with great mics and acoustics, plus an isolated vocal booth. Sessions can be run by one of our engineers, by someone you bring, or by yourself. Working remotely? We connect through Zoom, Source-Connect or Audiomovers ListenTo.</p>
             </div>
 
-            <div class="block service" id="service-karaoke">
+            <div class="block service card" id="service-karaoke">
                 <h3>Karaoke recording with a party</h3>
                 <p>Record a karaoke song together with your group: perfect for bachelor parties, birthdays or family gatherings. Sing the original lyrics or write your own version. You take the finished track home the same day.</p>
                 <p>Plan one extra hour after the session for editing and mixing. You'll find the karaoke prices in the <a href="#rates-other">rates</a>.</p>
@@ -569,96 +575,83 @@
             <div class="block team-intro">
                 <p class="section-intro">Our team is diverse and specialised, and works across many genres. We look for the right fit with every artist, because the most important thing is that you feel at ease with the space and the people around you.</p>
                 <p class="tagline">We try not to take ourselves too seriously, but our work as much as possible.</p>
-                <p>Our goal is to connect you with someone in our network who really gets your music, here in Amsterdam or remotely.</p>
+                <p class="section-intro">Our goal is to connect you with someone in our network who really gets your music, here in Amsterdam or remotely.</p>
             </div>
 
-                <div class="team-grid">
+            <div class="block team-grid">
 
-                    <article class="team-member" id="tim">
-                        <img src="fotos/tim.png" alt="Portrait of Tim Visser" class="team-photo">
-                        <h4>Tim Visser</h4>
-                        <p class="team-role">All-round recording &amp; mixing engineer · producer</p>
-                        <p>As the blessed owner of IJland Studio he's dedicated to embracing the DIY punk rock attitude
-                             of its founders into the workflow of todays artists, 
-                            who often know a thing or two about music production themselves.</p> 
-                            <p>Committed to enable a full sense of ownership by the artist with every project whilst guiding them to new highs 
-                            -both artistically as well as sonically-, is the basis of every collaboration. Never imposing, 
-                            always communicating and very empathic, in a light, loving and not all too serious but always emotional atmosphere
-                             is how he carries people and their projects forward.</p>
-                              <p>Always goes the extra mile and never stops improving 
-                             sound with Ahmad when nobody's watching.</p>
-                        <p class="team-projects"><strong>Now working on:</strong> projects with Mitch Rowland, Arc de
-                            Soleil and vastgoedmagnaat, and mixing a techno album with Rosati.</p>
-                        <p class="team-projects"><strong>Own music:</strong> Tim Visser, De lange visser</p>
-                    </article>
+                <article class="team-member card" id="tim">
+                    <img src="fotos/tim.png" alt="Portrait of Tim Visser" class="team-photo" loading="lazy">
+                    <div class="team-info">
+                        <h3 class="team-name">Tim Visser</h3>
+                        <p class="team-role">All-round recording and mixing engineer &amp; producer</p>
+                        <p>As the blessed owner of IJland Studio, he's dedicated to bringing the DIY punk rock attitude of its founders into the workflow of today's artists, who often know a thing or two about music production themselves.</p>
+                        <p>Committed to enabling a full sense of ownership by the artist with every project, whilst guiding them to new highs (both artistically and sonically), is the basis of every collaboration. Never imposing, always communicating and very empathic: a light, loving, not-all-too-serious but always emotional atmosphere is how he carries people and their projects forward. He always goes the extra mile, and never stops improving the sound with Ahmad when nobody's watching.</p>
+                        <p>Plays guitar, bass, some drums and percussion, is learning to play the piano, sings, writes songs and is always willing to add some of that experience to your production. His very special love goes to vocal recording sessions, or anything that sings and resonates from within, for that matter.</p>
+                        <p class="team-projects"><strong>Now:</strong> projects with the gentle Mitch Rowland, the groovy Arc de Soleil and the Dutch up-and-coming lo-fi/hi-fi indie supergroup vastgoedmagnaat, and mixing a techno album with Rosati, mirroring his endlessly broad musical taste.</p>
+                        <p class="team-links">Makes music as <a href="https://www.timvisser.tv/" target="_blank" rel="noopener">Tim Visser</a>, time enough for love and De lange visser.</p>
+                    </div>
+                </article>
 
-                    <article class="team-member" id="ahmad">
-                        <img src="fotos/ahmad.png" alt="Portrait of Ahmad Mansour" class="team-photo">
-                        <h4>Ahmad Mansour</h4>
-                        <p class="team-role">Recording &amp; mixing engineer · FOH</p>
-                        <p>Ahmad loves hardcore punk, loud music and Middle Eastern music. He's a formally trained
-                            engineer
-                            and has led the studio's sound since Tim took over in 2025. He also plays the oud.</p>
-                        <p class="team-projects"><strong>Now working on:</strong> CLITTEBAND and Fed Up</p>
-                        <p class="team-projects"><strong>Own music:</strong> bass in Snake Eater</p>
-                    </article>
+                <article class="team-member card" id="ahmad">
+                    <img src="fotos/ahmad.png" alt="Portrait of Ahmad Mansour" class="team-photo" loading="lazy">
+                    <div class="team-info">
+                        <h3 class="team-name">Ahmad Mansour</h3>
+                        <p class="team-role">Recording and mixing engineer with a deep love for (hardcore) punk, loud music and Middle Eastern music</p>
+                        <p>Whoever said Gen Z-ers don't know how to work hasn't had the pleasure of getting to know Ahmad. With a heart of gold, the cuddliness of a Syrian sand cat and the work ethic of a horse, he's the person every studio needs. He's as much the embodiment of IJland Studio as anyone can possibly be: a people person first and foremost, but no less an excellent engineer who knows what is needed when.</p>
+                        <p>Being the one who actually went to school for this line of work, he's mainly responsible for the studio's revived sound since Tim took over in 2025, and has been his right hand ever since. His FOH work has brought us tons of expertise in making records sound like an actual record on the way in, with everything set at zero. His communication skills and natural ability to put people at ease make him truly one of a kind.</p>
+                        <p class="team-projects"><strong>Now:</strong> working with Dutch ska-punk sensation CLITTEBAND and hardcore punk band Fed Up.</p>
+                        <p class="team-links">Member of <a href="https://snakeeater.bandcamp.com/album/al-hakam" target="_blank" rel="noopener">Snake Eater</a> on bass, and plays his grandmother's oud beautifully.</p>
+                    </div>
+                </article>
 
-                    <article class="team-member" id="yianni">
-                        <img src="fotos/yianni.png" alt="Portrait of Yianni Adams" class="team-photo">
-                        <h4>Yianni Adams <span class="team-location">Sydney · remote</span></h4>
-                        <p class="team-role">Guitarist · producer · multi-instrumentalist</p>
-                        <p>Yianni works in R&amp;B, neo soul, funk, avant-garde and jazz, as a session musician,
-                            recording
-                            engineer and producer. He holds a Bachelor of Music from the Australian Institute of Music
-                            and
-                            is known for blending warm analog tones with modern production.</p>
-                        <p class="team-projects"><strong>Own music:</strong> guitar in Kyoshi</p>
-                    </article>
+                <article class="team-member card" id="yianni">
+                    <img src="fotos/yianni.png" alt="Portrait of Yianni Adams" class="team-photo" loading="lazy">
+                    <div class="team-info">
+                        <h3 class="team-name">Yianni Adams <span class="team-location">Sydney · remote</span></h3>
+                        <p class="team-role">R'n'B, (neo) soul, funk, avant-garde, jazz and more</p>
+                        <p>Guitarist, producer, multi-instrumentalist. Since completing a Bachelor of Music degree at the Australian Institute of Music, he has established himself as an in-demand session musician, recording engineer and producer.</p>
+                        <p>Yianni's commitment to combining warm, analog tones with modern recording and production techniques is what separates him from other engineers, not to mention the painstaking care and love he puts into his craft. His mission is to collaborate broadly, build meaningful connections and support authentic artistic expression, whether it's tracking a single, mixing an album or soundtracking visuals.</p>
+                        <p class="team-projects"><strong>Now:</strong> working remotely from Sydney as a mixing engineer and producer. Remote recording sessions via IJland Studio are possible.</p>
+                        <p class="team-links">Guitarist in <a href="https://kyoshiband.bandcamp.com/album/kyoshi" target="_blank" rel="noopener">Kyoshi</a> · <a href="https://open.spotify.com/playlist/6LZMi92AsfrHMb8F1qDhjq" target="_blank" rel="noopener">Portfolio playlist</a></p>
+                    </div>
+                </article>
 
-                    <article class="team-member" id="thomas">
-                        <img src="fotos/thomas.png" alt="Portrait of Thomas Olivier" class="team-photo">
-                        <h4>Thomas Olivier</h4>
-                        <p class="team-role">Folk specialist · bluegrass, Americana, chamber pop</p>
-                        <p>A former punk rocker in Human Alert, Thomas now plays banjo, mandolin, guitar and double
-                            bass. He
-                            has worked with Levon Helm and Lisa O'Neill.</p>
-                        <p class="team-projects"><strong>Recent work:</strong> albums for Emma Wijdeveld and Timo de
-                            Jong
-                        </p>
-                        <p class="team-projects"><strong>Own music:</strong> Hackensaw Boys, Leadbeaters</p>
-                    </article>
+                <article class="team-member card" id="thomas">
+                    <img src="fotos/thomas.png" alt="Portrait of Thomas Olivier" class="team-photo" loading="lazy">
+                    <div class="team-info">
+                        <h3 class="team-name">Thomas Olivier</h3>
+                        <p class="team-role">Bluegrass, Americana, folk and more</p>
+                        <p>Former punk rocker from Human Alert turned folk, specialising in Americana, bluegrass and chamber pop. His latest projects include the albums of Emma Wijdeveld and Timo de Jong. He has worked with the likes of The Band's Levon Helm and Irish folk sensation Lisa O'Neill. Thomas' bio needs the fewest words: he's all vibe.</p>
+                        <p class="team-links">Member of <a href="https://hackensawboys.bandcamp.com/track/the-child-i-once-was" target="_blank" rel="noopener">Hackensaw Boys</a> and <a href="https://leadbeaters.bandcamp.com/album/leadbeaters-2" target="_blank" rel="noopener">Leadbeaters</a>, playing the banjo, mandolin, guitar and (double) bass. · <a href="https://open.spotify.com/playlist/77YgDFfcyuRqNLuBgitC4E" target="_blank" rel="noopener">Portfolio playlist</a></p>
+                    </div>
+                </article>
 
-                </div>
+            </div>
 
             <!-- HISTORY -->
             <h2 id="history">Our history</h2>
 
             <div class="block about-block" id="about-history">
-                <img src="fotos/hero.jpeg" alt="The historic building of IJland Studio in the Eastern Docklands" class="photo">
-                <p>The studio lives in the Eastern Docklands, once the shipping area of the Royal Dutch Lloyd. Our building was the Ontsmettingsgebouw, a quarantine building for migrants and goods. The live room used to be the coal-heating area, and Studio A was the laundry.</p>
+                <img src="fotos/hero.jpeg" alt="The historic building of IJland Studio in the Eastern Docklands" class="photo-wide" loading="lazy">
+                <p class="section-intro">The studio lives in the Eastern Docklands, once the shipping area of the Royal Dutch Lloyd. Our building was the Ontsmettingsgebouw, a quarantine building for migrants and goods. The live room used to be the coal-heating area, and Studio A was the laundry.</p>
 
                 <ol class="timeline">
                     <li>
                         <span class="timeline-year">Squat era</span>
-                        <p>When the shipyards were abandoned and the buildings fell apart, Amsterdam squatters moved in.
-                            Punk rockers built a basement studio out of Salvation Army materials.</p>
+                        <p>When the shipyards were abandoned and the buildings fell apart, Amsterdam squatters moved in. Punk rockers built a basement studio out of Salvation Army materials.</p>
                     </li>
                     <li>
                         <span class="timeline-year">1985</span>
-                        <p>The studio starts as Studio Zwembad ("Swimming Pool"), named after its water problems, in the
-                            heart of the punk scene around Raggende Manne. Once the water was fixed, it became IJland
-                            Studio, and its strong drum sound turned it into a professional studio.</p>
+                        <p>The studio starts as Studio Zwembad ("Swimming Pool"), named after its water problems, in the heart of the punk scene around Raggende Manne. Once the water was fixed, it became IJland Studio, and its strong drum sound turned it into a professional studio.</p>
                     </li>
                     <li>
                         <span class="timeline-year">2005</span>
-                        <p>Remko Schouten, Pavement's live engineer for almost twenty years, settles at IJland. Credits
-                            include Stephen Malkmus's <cite>Wig Out at Jagbags</cite>.</p>
+                        <p>Remko Schouten, Pavement's live engineer for almost twenty years, settles at IJland. Credits include Stephen Malkmus's <cite>Wig Out at Jagbags</cite>.</p>
                     </li>
                     <li>
                         <span class="timeline-year">2018</span>
-                        <p>Tim Visser starts recording here. He builds an isolation booth in the live room and a vocal
-                            booth in Studio A, and adds a wooden floor, extra windows and see-through doors between four
-                            spaces.</p>
+                        <p>Tim Visser starts recording here. He builds an isolation booth in the live room and a vocal booth in Studio A, and adds a wooden floor, extra windows and see-through doors between four spaces.</p>
                     </li>
                     <li>
                         <span class="timeline-year">2024</span>
@@ -671,33 +664,34 @@
             <h2 id="location">Where we are</h2>
 
             <div class="block about-block" id="about-location">
-                <p>IJland Studio is in the city centre, a short walk from the IJ. The Brazilië shopping centre is right across the street, bar and diner Fosco (with a terrace) is directly above the studio, and the Hoxton Lloyd Hotel is in the building next door. You can make music here 24/7, and there's a kitchen and lounge to cook and eat together.</p>
+                <p class="section-intro">IJland Studio is in the city centre, a short walk from the IJ. The Brazilië shopping centre is right across the street, bar and diner Fosco (with a terrace) is directly above the studio, and the Hoxton Lloyd Hotel is in the building next door. You can make music here 24/7, and there's a kitchen and lounge to cook and eat together.</p>
             </div>
 
-            <div id="directions">
+            <div class="block" id="directions">
                 <h3>How to get here</h3>
 
-                <h4>By public transport</h4>
-                <ul>
-                    <li>Tram 26 from Amsterdam Central Station: about 6 minutes to Rietlandpark, then a one-minute walk.
-                    </li>
-                    <li>Tram 7 from Leidseplein: about 15 minutes to Rietlandpark.</li>
-                </ul>
+                <div class="directions-grid">
+                    <div class="direction card">
+                        <h4>By public transport</h4>
+                        <ul>
+                            <li>Tram 26 from Amsterdam Central Station: about 6 minutes to Rietlandpark, then a one-minute walk.</li>
+                            <li>Tram 7 from Leidseplein: about 15 minutes to Rietlandpark.</li>
+                        </ul>
+                    </div>
 
-                <h4>By car</h4>
-                <p>Take exit S114 off the A10 ring road and follow the signs for Centrum. After the Piet Hein tunnel,
-                    turn right at the traffic lights, then right again onto Oostelijke Handelskade. The studio is about
-                    300 m down on the right: opposite the Jumbo, next to the Lloyd Hotel, in the same building as
-                    Café-bar Fosco. Look for the Peroni sign on the corner. Cars and taxis can stop in front to load and
-                    unload gear.</p>
+                    <div class="direction card">
+                        <h4>By car</h4>
+                        <p>Take exit S114 off the A10 ring road and follow the signs for Centrum. After the Piet Hein tunnel, turn right at the traffic lights, then right again onto Oostelijke Handelskade. The studio is about 300 m down on the right: opposite the Jumbo, next to the Lloyd Hotel, in the same building as Café-bar Fosco. Look for the Peroni sign on the corner. Cars and taxis can stop in front to load and unload gear.</p>
+                    </div>
 
-                <h4>Parking</h4>
-                <ul>
-                    <li><strong>Underground garage under Brazilië:</strong> first 1.5 hours free, then €3 per hour.
-                        Closes at 22:00.</li>
-                    <li><strong>Staying longer than a day?</strong> P+R Zeeburg, a five-minute drive away, costs €6 per
-                        day. From there, tram 26 takes you one stop to Rietlandpark.</li>
-                </ul>
+                    <div class="direction card">
+                        <h4>Parking</h4>
+                        <ul>
+                            <li><strong>Underground garage under Brazilië:</strong> first 1.5 hours free, then €3 per hour. Closes at 22:00.</li>
+                            <li><strong>Staying longer than a day?</strong> P+R Zeeburg, a five-minute drive away, costs €6 per day. From there, tram 26 takes you one stop to Rietlandpark.</li>
+                        </ul>
+                    </div>
+                </div>
             </div>
         </section>
 
@@ -707,95 +701,85 @@
             <p class="section-intro">We have three rates, depending on where you are in your career: unsigned artists, independent labels, and major labels or companies. All instruments are included.</p>
             <p class="price-note">All prices exclude 21% VAT.</p>
 
-                <!-- MAIN RATES -->
-                <div class="block rates-block" id="rates-main">
-                    <h4>Studio rates</h4>
-                    <table class="rates-table">
-                        <caption>Hourly rate, with the day rate (8 hours) in brackets</caption>
-                        <thead>
-                            <tr>
-                                <th scope="col">Booking</th>
-                                <th scope="col">Unsigned artists</th>
-                                <th scope="col">Independent labels</th>
-                                <th scope="col">Major labels / companies</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <th scope="row">Recording with engineer</th>
-                                <td>€65 (€450)</td>
-                                <td>€85 (€515)</td>
-                                <td>€130</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Studio A, no engineer<br><span class="rate-note">pre-production,
-                                        rehearse &amp; record</span></th>
-                                <td>€40 (€280)<br><span class="rate-note">min. 2 hours</span></td>
-                                <td>€55 (€375)</td>
-                                <td>€80</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Studio B, no engineer</th>
-                                <td>€30 (€210)<br><span class="rate-note">min. 2 hours</span></td>
-                                <td>€40 (€280)</td>
-                                <td>€60</td>
-                            </tr>
-                            <tr>
-                                <th scope="row">Full studio (A + B), no engineer</th>
-                                <td>€50 (€350)</td>
-                                <td>€70 (€465)</td>
-                                <td>€100</td>
-                            </tr>
-                        </tbody>
-                    </table>
+            <!-- MAIN RATES: a table on big screens, cards on phones.
+                 data-label tells the phone version what each cell is. -->
+            <div class="block rates-block card" id="rates-main">
+                <h3>Studio rates</h3>
+                <table class="rates-table">
+                    <caption>Hourly rate, with the day rate (8 hours) in brackets</caption>
+                    <thead>
+                        <tr>
+                            <th scope="col">Booking</th>
+                            <th scope="col">Unsigned artists</th>
+                            <th scope="col">Independent labels</th>
+                            <th scope="col">Major labels / companies</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <th scope="row">Recording with engineer</th>
+                            <td data-label="Unsigned artists">€65 (€450)</td>
+                            <td data-label="Independent labels">€85 (€515)</td>
+                            <td data-label="Major labels / companies">€130</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Studio A, no engineer <span class="rate-note">pre-production, rehearse &amp; record</span></th>
+                            <td data-label="Unsigned artists">€40 (€280) <span class="rate-note">min. 2 hours</span></td>
+                            <td data-label="Independent labels">€55 (€375)</td>
+                            <td data-label="Major labels / companies">€80</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Studio B, no engineer</th>
+                            <td data-label="Unsigned artists">€30 (€210) <span class="rate-note">min. 2 hours</span></td>
+                            <td data-label="Independent labels">€40 (€280)</td>
+                            <td data-label="Major labels / companies">€60</td>
+                        </tr>
+                        <tr>
+                            <th scope="row">Full studio (A + B), no engineer</th>
+                            <td data-label="Unsigned artists">€50 (€350)</td>
+                            <td data-label="Independent labels">€70 (€465)</td>
+                            <td data-label="Major labels / companies">€100</td>
+                        </tr>
+                    </tbody>
+                </table>
 
-                    <ul class="rates-extras">
-                        <li>Add an engineer to a studio-only booking (unsigned artists): +€40</li>
-                        <li>Mixing (unsigned artists): €50 per hour, or an estimate per project</li>
-                    </ul>
-                </div>
+                <ul class="rates-extras">
+                    <li>Add an engineer to a studio-only booking (unsigned artists): +€40</li>
+                    <li>Mixing (unsigned artists): €50 per hour, or an estimate per project</li>
+                </ul>
+            </div>
 
-                <!-- GOOD TO KNOW -->
-                <div class="block rates-block" id="rates-notes">
-                    <h4>Good to know</h4>
-                    <ul class="rates-notes">
-                        <li>Day rates run from 09:00 to 18:00. A day is 8 working hours.</li>
-                        <li><strong>Students and unsigned solo artists:</strong> 20% off recording with an engineer,
-                            Monday to Friday, 09:00–19:00, for bookings of 4 hours or more.</li>
-                        <li>Weekends: +20% (not for students and unsigned solo artists).</li>
-                        <li>Nights from 21:00: +40%.</li>
-                        <li>By booking, you agree to our <a href="fotos/general-terms.pdf">general terms and
-                                conditions</a>.</li>
-                    </ul>
-                </div>
+            <!-- GOOD TO KNOW -->
+            <div class="block rates-block card" id="rates-notes">
+                <h3>Good to know</h3>
+                <ul class="rates-notes">
+                    <li>Day rates run from 09:00 to 18:00. A day is 8 working hours.</li>
+                    <li><strong>Students and unsigned solo artists:</strong> 20% off recording with an engineer, Monday to Friday, 09:00–19:00, for bookings of 4 hours or more.</li>
+                    <li>Weekends: +20% (not for students and unsigned solo artists).</li>
+                    <li>Nights from 21:00: +40%.</li>
+                    <li>By booking, you agree to our <a href="fotos/general-terms.pdf">general terms and conditions</a>.</li>
+                </ul>
+            </div>
 
-                <!-- OTHER SERVICES -->
-                <div class="block rates-block" id="rates-other">
-                    <h4>Other services</h4>
-                    <ul class="price-list">
-                        <li><span class="price-item">Voice-over with engineer (Studio A)</span> <span class="price">€110
-                                per hour</span></li>
-                        <li><span class="price-item">Podcasts (Studio A)</span> <span class="price">€125 per hour</span>
-                        </li>
-                        <li><span class="price-item">Writing camps (full studio, with engineer and gear)</span> <span
-                                class="price">€150 per hour · €1,050 per day · €1,500 for 12 hours round the
-                                clock</span></li>
-                        <li><span class="price-item">Film location, arts &amp; education</span> <span class="price">€70
-                                per hour</span></li>
-                        <li><span class="price-item">Film location, commercial &amp; entertainment</span> <span
-                                class="price">€100 per hour</span></li>
-                    </ul>
+            <!-- OTHER SERVICES -->
+            <div class="block rates-block card" id="rates-other">
+                <h3>Other services</h3>
+                <ul class="price-list">
+                    <li><span class="price-item">Voice-over with engineer (Studio A)</span> <span class="price">€110 per hour</span></li>
+                    <li><span class="price-item">Podcasts (Studio A)</span> <span class="price">€125 per hour</span></li>
+                    <li><span class="price-item">Writing camps (full studio, with engineer and gear)</span> <span class="price">€150 per hour · €1,050 per day · €1,500 for 12 hours round the clock</span></li>
+                    <li><span class="price-item">Film location, arts &amp; education</span> <span class="price">€70 per hour</span></li>
+                    <li><span class="price-item">Film location, commercial &amp; entertainment</span> <span class="price">€100 per hour</span></li>
+                </ul>
 
-                    <h5>Karaoke recording <span class="rate-note">minimum 2 hours</span></h5>
-                    <ul class="price-list">
-                        <li><span class="price-item">Individuals</span> <span class="price">€40 per hour + €6 per person
-                                per hour + €40 final mix</span></li>
-                        <li><span class="price-item">Companies</span> <span class="price">€50 per hour + €10 per person
-                                per hour + €85 final mix</span></li>
-                    </ul>
+                <h4>Karaoke recording <span class="rate-note">minimum 2 hours</span></h4>
+                <ul class="price-list">
+                    <li><span class="price-item">Individuals</span> <span class="price">€40 per hour + €6 per person per hour + €40 final mix</span></li>
+                    <li><span class="price-item">Companies</span> <span class="price">€50 per hour + €10 per person per hour + €85 final mix</span></li>
+                </ul>
 
-                    <p>Gift vouchers are available too: just ask us.</p>
-                </div>
+                <p class="price-note">Gift vouchers are available too: just ask us.</p>
+            </div>
         </section>
 
         <!-- ==================== REFERENCES ==================== -->
@@ -803,137 +787,138 @@
             <h2>References</h2>
             <p class="section-intro">Every track here was recorded, at least partly, at IJland Studio, and most were mixed by one of our engineers. Curious about the production? Just ask us.</p>
 
+            <!-- CMS later: Tim adds new releases here through the CMS -->
             <div class="block releases" id="releases">
                 <h3>Releases</h3>
                 <div class="releases-grid">
-                    <article class="release" id="release-1">
+                    <article class="release card" id="release-1">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=3725181253/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=3725181253/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 1" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-2">
+                    <article class="release card" id="release-2">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=2171970476/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=2171970476/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 2" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-3">
+                    <article class="release card" id="release-3">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3483298141/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3483298141/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 3" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-4">
+                    <article class="release card" id="release-4">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=2693079392/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=2693079392/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 4" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-5">
+                    <article class="release card" id="release-5">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3304255184/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3304255184/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 5" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-6">
+                    <article class="release card" id="release-6">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3918111970/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3918111970/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 6" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-7">
+                    <article class="release card" id="release-7">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=2883920511/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=2883920511/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 7" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-8">
+                    <article class="release card" id="release-8">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=1092109373/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=1092109373/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 8" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-9">
+                    <article class="release card" id="release-9">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3043119546/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/track=449878833/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3043119546/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/track=449878833/"
                             title="Bandcamp player: release 9" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-10">
+                    <article class="release card" id="release-10">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=1450889747/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=1450889747/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 10" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-11">
+                    <article class="release card" id="release-11">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=3496178052/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=3496178052/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 11" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-12">
+                    <article class="release card" id="release-12">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=1545403744/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=1545403744/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 12" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-13">
+                    <article class="release card" id="release-13">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=523120994/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=523120994/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 13" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-14">
+                    <article class="release card" id="release-14">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=920322070/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=920322070/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 14" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-15">
+                    <article class="release card" id="release-15">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=963481469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=963481469/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 15" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-16">
+                    <article class="release card" id="release-16">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3899363157/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3899363157/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 16" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-17">
+                    <article class="release card" id="release-17">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=2694678733/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=2694678733/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 17" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-18">
+                    <article class="release card" id="release-18">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=4113346873/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=4113346873/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 18" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-19">
+                    <article class="release card" id="release-19">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=2514179262/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/track=3956398377/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=2514179262/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/track=3956398377/"
                             title="Bandcamp player: release 19" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-20">
+                    <article class="release card" id="release-20">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3725635332/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3725635332/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 20" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-21">
+                    <article class="release card" id="release-21">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=122391550/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=122391550/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 21" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-22">
+                    <article class="release card" id="release-22">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=901908306/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=901908306/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 22" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-23">
+                    <article class="release card" id="release-23">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3961672932/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3961672932/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 23" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-24">
+                    <article class="release card" id="release-24">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=411004109/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=411004109/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 24" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-25">
+                    <article class="release card" id="release-25">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/album=3403491597/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/track=3922433801/"
+                            src="https://bandcamp.com/EmbeddedPlayer/album=3403491597/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/track=3922433801/"
                             title="Bandcamp player: release 25" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
-                    <article class="release" id="release-26">
+                    <article class="release card" id="release-26">
                         <iframe
-                            src="https://bandcamp.com/EmbeddedPlayer/track=72547887/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/artwork=small/transparent=true/"
+                            src="https://bandcamp.com/EmbeddedPlayer/track=72547887/size=large/bgcol=ffffff/linkcol=0687f5/tracklist=false/transparent=true/"
                             title="Bandcamp player: release 26" loading="lazy" class="bandcamp-player"></iframe>
                     </article>
                 </div>
@@ -941,7 +926,7 @@
 
             <div class="block artists" id="artists">
                 <h3>Artists</h3>
-                <p>From 50 Cent to Ryley Walker, local favourites and first-timers: here's a selection of artists who had some good times at IJland Studio.</p>
+                <p class="section-intro">From 50 Cent to Ryley Walker, local favourites and first-timers: here's a selection of artists who had some good times at IJland Studio.</p>
                 <ul class="artist-list">
                     <li>50 Cent</li>
                     <li>Ryley Walker</li>
@@ -987,54 +972,54 @@
                     <li>Zach Condon (Beirut)</li>
                 </ul>
             </div>
+        </section>
+
+        <!-- ===== BACK TO TOP: sticky, so it stops right above the footer ===== -->
+        <a href="#" class="to-top" aria-label="Back to top">↑</a>
+
     </main>
 
-
-
-
-    <!-- ===== FOOTER: always visible ===== -->
+    <!-- ===== FOOTER: always visible. Its photo changes per page (see CSS) ===== -->
     <footer class="site-footer">
-        <address>
-    <a href="https://www.google.com/maps/search/?api=1&query=IJland+Studio+Rietlandpark+371+Amsterdam" class="address-link" target="_blank" rel="noopener">
-        IJland Studio<br>
-        Rietlandpark 371<br>
-        1019 EM Amsterdam<br>
-        The Netherlands
-    </a>
-</address>
-        <ul class="footer-links">
-            <li><a href="https://wa.me/31XXXXXXXXX" class="book-button" target="_blank" rel="noopener">WhatsApp</a></li>
-            <li><a href="mailto:EMAIL-HERE" class="contact-link" data-email="EMAIL-HERE" data-name="IJland Studio">Email</a></li>
-            <li><a href="https://www.instagram.com/ijlandstudio">Instagram</a></li>
-        </ul>
-        <ul class="rights-and-credits">
-        <li>© 2026 IJland Studio</li>
-        <li>Designed and built by <a href="mailto:YOUR-EMAIL" class="contact-link" data-email="YOUR-EMAIL" data-name="R. Moudden">R.Moudden</a></li>
-    </ul>
-</footer>
+        <div class="footer-main">
+            <address>
+                <a href="https://www.google.com/maps/search/?api=1&amp;query=IJland+Studio+Rietlandpark+371+Amsterdam" class="address-link" target="_blank" rel="noopener">
+                    IJland Studio<br>
+                    Rietlandpark 371<br>
+                    1019 EM Amsterdam
+                </a>
+            </address>
 
-<a href="#" class="to-top" aria-label="Back to top">↑</a>
-        </section>
-    
-
-<!-- ===== CONTACT POP-UP ===== -->
-<dialog class="contact-dialog" id="contact-dialog">
-    <form class="contact-form" id="contact-form">
-        <h3>Message to <span id="contact-to"></span></h3>
-
-        <label for="contact-subject">Subject</label>
-        <input type="text" id="contact-subject" name="subject" required>
-
-        <label for="contact-message">Message</label>
-        <textarea id="contact-message" name="message" rows="6" required></textarea>
-
-        <div class="contact-actions">
-            <button type="button" class="contact-cancel">Cancel</button>
-            <button type="submit" class="contact-send">Send</button>
+            <ul class="footer-links">
+                <li><a href="https://wa.me/31XXXXXXXXX" target="_blank" rel="noopener">WhatsApp</a></li>
+                <li><a href="mailto:EMAIL-HERE" class="contact-link" data-email="EMAIL-HERE" data-name="IJland Studio">Email</a></li>
+                <li><a href="https://www.instagram.com/ijlandstudio" target="_blank" rel="noopener">Instagram</a></li>
+            </ul>
         </div>
-    </form>
-</dialog>
 
+        <ul class="rights-and-credits">
+            <li>© 2026 IJland Studio</li>
+            <li>Designed and built by <a href="mailto:YOUR-EMAIL" class="contact-link" data-email="YOUR-EMAIL" data-name="R. Moudden">R. Moudden</a></li>
+        </ul>
+    </footer>
+
+    <!-- ===== CONTACT POP-UP ===== -->
+    <dialog class="contact-dialog" id="contact-dialog">
+        <form class="contact-form" id="contact-form">
+            <h3>Message to <span id="contact-to"></span></h3>
+
+            <label for="contact-subject">Subject</label>
+            <input type="text" id="contact-subject" name="subject" required>
+
+            <label for="contact-message">Message</label>
+            <textarea id="contact-message" name="message" rows="6" required></textarea>
+
+            <div class="contact-actions">
+                <button type="button" class="contact-cancel">Cancel</button>
+                <button type="submit" class="contact-send">Send</button>
+            </div>
+        </form>
+    </dialog>
 
 </body>
 
