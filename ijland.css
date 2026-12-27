@@ -64,9 +64,8 @@ a:focus-visible {
     outline-offset: 3px;
 }
 
-#home > *,
-#studios > *,
-#team > * {
+.page > *,
+.site-footer > * {
     position: relative;
     z-index: 1;
 }
@@ -102,7 +101,7 @@ a:focus-visible {
     justify-content: flex-end;
     background-image: linear-gradient(to bottom,
             rgba(0, 0, 0, 0) 35%,
-            rgba(0, 0, 0, 0.9) 100%), url("fotos/hero-big.png");
+            rgba(0, 0, 0, 0.9) 100%), url("fotos/console2.jpeg");
     background-position: center;
     background-size: cover;
     height: 400px;
@@ -140,7 +139,7 @@ a:focus-visible {
     z-index: 10;
     background-image:
         linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 0, 0, 0.55)),
-        url("fotos/console.jpeg");
+        url("fotos/console2.jpeg");
     background-size: cover;
     background-position: center 40%;
     border-top: 1px solid #2E3033;
@@ -183,7 +182,10 @@ a:focus-visible {
     color: #121314;
 }
 
-/* Phones: one row to swipe */
+/*==============================
+  @MEDIA QUERY
+==============================*/
+
 @media (max-width: 700px) {
     .main-nav ul {
         display: flex;
@@ -217,6 +219,10 @@ a:focus-visible {
     }
     .why::before {
     width: 65%;
+}
+
+.site-footer::after {
+    width: 80%;
 }
 }
 
@@ -463,22 +469,30 @@ padding: 24px;
      background-color: #000000;
 }
 
-#services::before {
+
+#service-preproduction {
+    position: relative;
+    margin-top: var(--space-breathe);
+}
+
+#service-preproduction::before {
     content: "";
     position: absolute;
     right: 0;
-    top: 40%;
-transform: translateY(-60%);
-    width: 45%;
-    aspect-ratio: 2 / 3;
+    bottom: calc(100% + var(--space-breathe) / 2);
+    transform: translateY(50%);
+    width: min(60%, 640px);
+    aspect-ratio: 3 / 2;
     background-image: url("fotos/piano.jpeg");
     background-size: cover;
     background-position: center;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-    opacity: 0.6;
-    z-index: 0;
+    mask-image: radial-gradient(ellipse at center, black 25%, transparent 70%);
+    opacity: 0.9;
+    z-index: -1;
     pointer-events: none;
 }
+
+
 
 /*==============================
   SECTION: TEAM
@@ -489,27 +503,27 @@ transform: translateY(-60%);
      background-color: #000000;
 }
 
-#team::before {
+#history {
+    position: relative;
+    margin-top: var(--space-breathe);
+}
+
+#history::before {
     content: "";
     position: absolute;
     right: 0;
-    top: 40%;
-transform: translateY(-60%);
-    width: 45%;
-    aspect-ratio: 2 / 3;
+    bottom: calc(100% + var(--space-breathe) / 2);
+    transform: translateY(50%);
+    width: min(60%, 640px);
+    aspect-ratio: 3 / 2;
     background-image: url("fotos/piano.jpeg");
     background-size: cover;
     background-position: center;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-    opacity: 0.6;
-    z-index: 0;
+    mask-image: radial-gradient(ellipse at center, black 25%, transparent 70%);
+    opacity: 0.9;
+    z-index: -1;
     pointer-events: none;
 }
-
-
-
-
-
 
 
 
@@ -522,20 +536,25 @@ transform: translateY(-60%);
      background-color: #000000;
 }
 
-#rates::before {
+#rates-other {
+    position: relative;
+    margin-top: var(--space-breathe);
+}
+
+#rates-other::before {
     content: "";
     position: absolute;
     right: 0;
-    top: 50%;
-transform: translateY(-50%);
-    width: 45%;
-    aspect-ratio: 2 / 3;
-    background-image: url("fotos/eguitar.jpg");
+    bottom: calc(100% + var(--space-breathe) / 2);
+    transform: translateY(50%);
+    width: min(60%, 640px);
+    aspect-ratio: 3 / 2;
+    background-image: url("fotos/acoustic-guitar.jpg");
     background-size: cover;
-    background-position: center;
-    mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
-    opacity: 0.6;
-    z-index: 0;
+    background-position: center 30%;
+    mask-image: radial-gradient(ellipse at center, black 2%, transparent 70%);
+    opacity: 0.9;
+    z-index: -1;
     pointer-events: none;
 }
 
@@ -559,7 +578,7 @@ transform: translateY(-50%);
 transform: translateY(-15%);
     width: 45%;
     aspect-ratio: 2 / 3;
-    background-image: url("fotos/drums.jpeg");
+    background-image: url("fotos/electric-guitar2.jpg");
     background-size: cover;
     background-position: center;
     mask-image: radial-gradient(ellipse at center, black 30%, transparent 70%);
@@ -598,11 +617,15 @@ transform: translateY(-15%);
   FOOTER
 ==============================*/
 
+
+
 .site-footer {
+    display: flex;
+    flex-direction: column;
     position: relative;
     overflow: hidden;
-    min-height: 250px;
-    padding: var(--space-section) var(--space-side);
+    min-height: 280px;
+   padding: var(--space-section) var(--space-side) 20px;
     background-image: linear-gradient(to bottom, #000000 0%, rgba(0, 0, 0, 0) 160px);
     color: #9A9C9F;
     font-size: 15px;
@@ -612,45 +635,57 @@ transform: translateY(-15%);
 .site-footer::after {
     content: "";
     position: absolute;
-    right: 8%;
-    bottom: 20%;
-    width: min(45%, 520px);
-    aspect-ratio: 3 / 2;
+    right: 1%;
+    bottom: 12%;
+    width: min(45%, 560px);
+    aspect-ratio: 1 / 1;
     background-image: url("fotos/drums.jpeg");
     background-size: cover;
-    background-position: center;
-    mask-image: radial-gradient(ellipse at 70% 70%, black 50%, transparent 70%);
+    background-position: center 45%;
+    mask-image: radial-gradient(ellipse at center, black 65%, transparent 70%);
     opacity: 0.9;
     pointer-events: none;
 }
-
 /* keep the text on top of the photo */
-.site-footer > * {
-    position: relative;
-    z-index: 1;
-}
+
 
 .site-footer address {
     font-style: normal;
     line-height: 1.6;
     color: #E8E6E1;
+    
 }
 
 .footer-links {
     list-style: none;
     padding: 0;
-    margin: 24px 0;
-    display: flex;
-    gap: 24px;
+    margin: 30px 0;
+    gap: 18px;
+    font-size: 12px;
 }
 
-.copyright,
-.credit {
-    margin: 4px 0 0;
+.rights-and-credits {
+    list-style: none;
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 8px 24px;
+    margin: auto 0 0;
+    padding: 0;
     font-family: "JetBrains Mono", monospace;
     font-size: 12px;
     letter-spacing: 0.04em;
 }
+
+.address-link {
+    color: #E8E6E1;
+    text-decoration: none;
+}
+
+.address-link:hover {
+    color: #F5C542;
+}
+
 
 
 
