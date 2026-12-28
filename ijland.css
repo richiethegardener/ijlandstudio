@@ -873,8 +873,12 @@ transition: filter 0.4s;
 ==============================*/
 
 #artists::before {
-     width: min(60%, 640px);
+     width: min(100%, 640px);
     background-image: url("fotos/eguitar.jpg");
+    background-position: center;
+    aspect-ratio: 1 / 1;
+    right: 0;
+    filter: brightness(1.6);
 }
 
 #releases {
