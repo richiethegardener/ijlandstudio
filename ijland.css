@@ -165,7 +165,7 @@ summary:focus-visible {
     bottom: calc(100% + var(--space-breathe) / 2);
     transform: translateY(50%);
     width: min(60%, 640px);
-    aspect-ratio: 3 / 2;
+    aspect-ratio: 5 / 4;
     background-size: cover;
     background-position: center;
     mask-image: radial-gradient(ellipse at center, black 25%, transparent 70%);
@@ -552,6 +552,7 @@ main section {
 
 #service-preproduction::before {
     background-image: url("fotos/bass.jpg");
+    width: (35%, 500px);
 }
 
 .service p {
@@ -873,7 +874,6 @@ transition: filter 0.4s;
 
 #artists::before {
      width: min(60%, 640px);
-    aspect-ratio: 3 / 2;
     background-image: url("fotos/eguitar.jpg");
 }
 
@@ -883,7 +883,7 @@ transition: filter 0.4s;
 
 .releases-grid {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(min(100%, 340px), 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 220px), 1fr));
     gap: 16px;
 }
 
@@ -911,10 +911,13 @@ transition: filter 0.4s;
 }
 
 .artist-list li {
-    padding: 5px 0;
+    padding: 4px 0;
+    font-size: 16px;
+    line-height: 1.5;
     color: var(--grey);
     break-inside: avoid;
 }
+
 
 
 /*==============================
@@ -959,12 +962,38 @@ transition: filter 0.4s;
 
 /* a different photo per page: change the url, the rest stays the same */
 /* a different photo per page */
-body[data-page="home"] .site-footer::after       { background-image: url("fotos/drums.jpeg"); }
-body[data-page="studios"] .site-footer::after    { background-image: url("fotos/electric-guitar3.jpg"); }
-body[data-page="services"] .site-footer::after   { background-image: url("fotos/console2.jpeg"); }
+
+
+body[data-page="home"] .site-footer::after { 
+    background-image: url("fotos/drums.jpeg"); 
+background-position: center 55%;
+    mask-image: radial-gradient(ellipse at center, black 48%, transparent 60%);
+}
+
+
+body[data-page="studios"] .site-footer::after { 
+    background-image: url("fotos/electric-guitar3.jpg");
+    background-position: center 55%;
+    mask-image: radial-gradient(ellipse at center, black 48%, transparent 60%);
+} 
+
+
+body[data-page="services"] .site-footer::after {
+    background-image: url("fotos/console2.jpeg");
+    background-position: center 85%;
+    mask-image: radial-gradient(ellipse at center, black 45%, transparent 60%);
+}
+
+
 body[data-page="team"] .site-footer::after       { background-image: url("fotos/acoustic-guitars.jpg"); }
+
+
 body[data-page="rates"] .site-footer::after      { background-image: url("fotos/electric-guitars.jpg"); }
+
+
 body[data-page="references"] .site-footer::after { background-image: url("fotos/acoustic-guitar.jpg"); }
+
+
 .site-footer {
     position: relative;
     overflow: hidden;
@@ -1008,14 +1037,6 @@ body[data-page="references"] .site-footer::after { background-image: url("fotos/
     flex-grow: 1;
 }
 
-.site-footer address {
-    font-style: normal;
-}
-
-/* the address on one line: hide the line breaks */
-.address-link br {
-    display: none;
-}
 
 .footer-links {
     display: flex;
@@ -1038,7 +1059,7 @@ body[data-page="references"] .site-footer::after { background-image: url("fotos/
     letter-spacing: 0.04em;
     text-decoration: underline;
     text-decoration-thickness: 1px;
-    text-underline-offset: 2px;
+    text-underline-offset: 3px;
 }
 
 
@@ -1196,16 +1217,17 @@ body[data-page="references"] .site-footer::after { background-image: url("fotos/
         padding-bottom: calc(var(--nav-height) + 16px);
     }
 
-    .intro h1 {
+        .intro h1 {
         font-size: 30px;
-        margin-bottom: 8px;
+        margin-bottom: 20px;
+        max-width: none;
     }
 
     .intro p {
         font-size: 16px;
-        line-height: 1.5;
+        line-height: 1.6;
+        max-width: 85%;
     }
-
     /* --- text a size smaller --- */
     h2 {
         font-size: 40px;
@@ -1350,9 +1372,33 @@ body[data-page="references"] .site-footer::after { background-image: url("fotos/
         text-align: left;
     }
 
-    .artist-list {
+        /* --- releases: swipe sideways, like the galleries --- */
+    /* --- releases: a scroll box, framed like the team cards --- */
+    .releases-grid {
+        display: grid;
+        grid-template-columns: 1fr;
+        gap: 12px;
+        max-height: 70vh;
+        overflow-y: auto;
+        scroll-snap-type: y mandatory;
+        padding: 12px;
+        border: 1px solid var(--border);
+        border-radius: 10px;
+         background-color: #000000;
+    }
+
+       .release {
+        scroll-snap-align: start;
+        border-color: var(--border-light);
+    }
+
+        .artist-list {
         columns: 2;
         column-gap: 20px;
+    }
+
+    .artist-list li {
+        font-size: 15px;
     }
 
     /* --- footer --- */
@@ -1367,12 +1413,27 @@ body[data-page="references"] .site-footer::after { background-image: url("fotos/
         opacity: 0.6;
     }
 
-   
+       /* address on 3 lines */
+        .address-line {
+        display: block;
+        text-decoration: underline;
+        text-decoration-thickness: 1px;
+        text-underline-offset: 3px;
+    }
 
+    /* the same 24px gap: links ↔ address ↔ © group */
     .rights-and-credits {
         flex-direction: column;
         gap: 6px;
-        padding-top: 32px;
+        padding-top: 24px;
+    }
+
+    .rights-and-credits li:first-child {
+        margin-bottom: 18px;
+    }
+
+        .rights-and-credits li:first-child a {
+        text-decoration: none;
     }
 
     .to-top {
