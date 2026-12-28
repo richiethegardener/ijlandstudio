@@ -1396,6 +1396,11 @@ body[data-page="references"] .site-footer::after { background-image: url("fotos/
         border-color: var(--border-light);
     }
 
+       #artists::before {
+        right: calc(var(--space-side) * -1);
+        background-position: right center;
+    }
+
         .artist-list {
         columns: 2;
         column-gap: 20px;
