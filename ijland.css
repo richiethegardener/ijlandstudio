@@ -308,8 +308,8 @@ main section {
 
 .why::before {
     width: min(40%, 420px);
-    aspect-ratio: 2 / 3;
-    background-image: url("fotos/mic.jpeg");
+    aspect-ratio: 5 / 8;
+    background-image: url("fotos/mic2.jpg");
 }
 
 .why ul {
@@ -634,13 +634,22 @@ main section {
 }
 
 /* full width: stretches past the section's side padding */
+/* the frame: same dark card as the team members */
+.photo-frame {
+    margin: 25px auto 32px;
+    max-width: 800px;
+}
+
+/* the photo inside: same rounded corners as the team photos */
 .photo-wide {
     display: block;
-    width: calc(100% + 2 * var(--space-side));
-    max-width: none;
-    margin: 8px calc(var(--space-side) * -1) 32px;
-    aspect-ratio: 21 / 9;
+    width: 100%;
+    aspect-ratio: 16 / 9;
     object-fit: cover;
+    object-position: center;
+    border-radius: 6px;
+    filter: brightness(0.8);
+transition: filter 0.4s;
 }
 
 .timeline {
@@ -949,13 +958,13 @@ main section {
 ==============================*/
 
 /* a different photo per page: change the url, the rest stays the same */
-body[data-page="home"]       { --footer-img: url("fotos/drums.jpeg"); }
-body[data-page="studios"]    { --footer-img: url("fotos/bass.jpg"); }
-body[data-page="services"]   { --footer-img: url("fotos/console-3.jpg"); }
-body[data-page="team"]       { --footer-img: url("fotos/console.jpeg"); }
-body[data-page="rates"]      { --footer-img: url("fotos/mic.jpeg"); }
-body[data-page="references"] { --footer-img: url("fotos/drums.jpeg"); }
-
+/* a different photo per page */
+body[data-page="home"] .site-footer::after       { background-image: url("fotos/drums.jpeg"); }
+body[data-page="studios"] .site-footer::after    { background-image: url("fotos/electric-guitar3.jpg"); }
+body[data-page="services"] .site-footer::after   { background-image: url("fotos/console2.jpeg"); }
+body[data-page="team"] .site-footer::after       { background-image: url("fotos/acoustic-guitars.jpg"); }
+body[data-page="rates"] .site-footer::after      { background-image: url("fotos/electric-guitars.jpg"); }
+body[data-page="references"] .site-footer::after { background-image: url("fotos/acoustic-guitar.jpg"); }
 .site-footer {
     position: relative;
     overflow: hidden;
@@ -991,40 +1000,51 @@ body[data-page="references"] { --footer-img: url("fotos/drums.jpeg"); }
 }
 
 .footer-main {
-    display: flex;
+     display: flex;
     flex-direction: column;
-    gap: 20px;
+    /* pushes the rows down, right above the rights */
+    justify-content: flex-end;
+    gap: 12px;
     flex-grow: 1;
 }
 
 .site-footer address {
     font-style: normal;
-    line-height: 1.6;
 }
 
-/* address and links: thin, underlined, no buttons */
-.address-link,
-.footer-links a {
-    color: var(--cream);
-    font-weight: 300;
-    font-size: 17px;
-    text-decoration: underline;
-    text-decoration-thickness: 1px;
-    text-underline-offset: 5px;
-}
-
-.address-link:hover,
-.footer-links a:hover {
-    color: var(--yellow);
+/* the address on one line: hide the line breaks */
+.address-link br {
+    display: none;
 }
 
 .footer-links {
-    list-style: none;
-    margin: auto 0;
-    padding: 0;
     display: flex;
     flex-direction: column;
-    gap: 12px;
+     list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8p;
+}
+
+/* address and links: same font as the rights */
+
+
+.footer-links a {
+    color: var(--muted);
+    font-family: "JetBrains Mono", monospace;
+    font-size: 12px;
+    letter-spacing: 0.04em;
+    text-decoration: underline;
+    text-decoration-thickness: 1px;
+    text-underline-offset: 2px;
+}
+
+
+
+.footer-links a:hover {
+    color: var(--yellow);
 }
 
 .rights-and-credits {
@@ -1337,20 +1357,17 @@ body[data-page="references"] { --footer-img: url("fotos/drums.jpeg"); }
 
     /* --- footer --- */
     .site-footer {
-        min-height: 340px;
+        min-height: 440px;
     }
 
     .site-footer::after {
-        width: 70%;
-        right: -8%;
-        bottom: 10%;
-        opacity: 0.55;
+        width: 80%;
+        right: -6%;
+        bottom: 140px;
+        opacity: 0.6;
     }
 
-    .address-link,
-    .footer-links a {
-        font-size: 16px;
-    }
+   
 
     .rights-and-credits {
         flex-direction: column;
